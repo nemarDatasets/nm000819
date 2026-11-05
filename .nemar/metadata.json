@@ -1,9 +1,36 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Resting-state fNIRS functional connectivity in highly vital and flourishing adults (Goldbeck et al. 2019)",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 adults, used to assess functional connectivity of posterior cortical areas. Participants were grouped by level of flourishing and subjective vitality (high vs. normal). The data are a BIDS-NIRS (SNIRF) conversion of a public DANS release and contain HbO and HbR time courses from a 52-channel system.",
+  "methods_description": "Seven-minute resting-state recordings were acquired with a 52-channel continuous-wave Hitachi ETG-4000 Optical Topography System at 10 Hz. Oxy- and deoxyhemoglobin time courses were converted to SNIRF without filtering or resampling.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "F. Goldbeck": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "functional connectivity"
+    },
+    {
+      "term": "flourishing"
+    },
+    {
+      "term": "vitality"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17026/dans-zym-vewk",
@@ -26,43 +53,30 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "The positive brain. Behavioral and fNIRS data (resting state cortical FC)",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "165 MB (44 files)"
+    "310 MB (148 files)"
   ],
   "formats": [
+    ".asv",
+    ".csv",
     ".json",
+    ".m",
+    ".mat",
+    ".md",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sav",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "description": "Resting-state functional connectivity of posterior cortical brain areas was measured with functional near-infrared spectroscopy (fNIRS) in 43 participants. Participants were grouped by level of flourishing and subjective vitality (high vs. normal). This copy is a BIDS-NIRS (SNIRF) conversion of the public DANS release, containing 7-minute resting-state HbO/HbR recordings.",
-  "methods_description": "Recordings were acquired with a Hitachi ETG-4000 continuous-wave multichannel NIRS system (52 channels, 10 Hz temporal resolution) during a 7-minute resting-state run. Oxy and deoxy hemoglobin time courses were converted to SNIRF without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "resting state"
-    },
-    {
-      "term": "functional connectivity"
-    },
-    {
-      "term": "flourishing"
-    },
-    {
-      "term": "subjective vitality"
-    },
-    {
-      "term": "positive psychology"
-    }
-  ],
-  "source_hash": "8180ca4582c4101a33747a379d0ccb28175b4eaebff6668aa53c91afd85ab290"
+  "source_hash": "57fb4c2078483ba16a6d5c5eb8a6c4cc85feed5e63e0445e020657dbe93a4592"
 }
