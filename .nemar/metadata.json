@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resting-state fNIRS functional connectivity in highly vital and flourishing adults (Goldbeck et al. 2019)",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 adults, used to assess functional connectivity of posterior cortical areas. Participants were grouped by level of flourishing and subjective vitality (high vs. normal). The data are a BIDS-NIRS (SNIRF) conversion of a public DANS release and contain HbO and HbR time courses from a 52-channel system.",
-  "methods_description": "Seven-minute resting-state recordings were acquired with a 52-channel continuous-wave Hitachi ETG-4000 Optical Topography System at 10 Hz. Oxy- and deoxyhemoglobin time courses were converted to SNIRF without filtering or resampling.",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 adults, used to assess functional connectivity of posterior cortical areas in relation to flourishing and subjective vitality. Participants were grouped by high versus normal levels of flourishing and vitality. Each participant has one 7-minute resting-state run with oxy- and deoxy-hemoglobin time courses from 52 channels. The files are a BIDS-NIRS (SNIRF) conversion of the public DANS release.",
+  "methods_description": "Data were recorded with a Hitachi ETG-4000 continuous-wave, multichannel NIRS system (52 channels, 3 cm channel distance, 10 Hz sampling rate, wavelengths 695 and 830 nm). Each participant completed a 7-minute resting-state recording. Hemoglobin signals are provided as released, in mM*mm. They were converted to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,6 +29,9 @@
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "positive psychology"
     }
   ],
   "related_identifiers": [
@@ -59,7 +62,7 @@
     "nirs"
   ],
   "sizes": [
-    "310 MB (148 files)"
+    "475 MB (191 files)"
   ],
   "formats": [
     ".asv",
@@ -78,5 +81,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "57fb4c2078483ba16a6d5c5eb8a6c4cc85feed5e63e0445e020657dbe93a4592"
+  "source_hash": "7b9f20d0cd09f88a7e592cd4f3ae2ba23dc9327131cd1bdbe87dcb3e23fcbfc7"
 }
