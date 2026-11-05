@@ -1,0 +1,69 @@
+{
+ "reader": "table",
+ "include_regex": "fNIRS_rawdata/RS_VP\\d+_Probe_(?:Oxy|Deoxy)\\.csv$",
+ "group": {
+  "key_regex": "(?P<key>RS_VP\\d+)_Probe_(?:Oxy|Deoxy)\\.csv$",
+  "roles": {
+   "oxy": {
+    "regex": "_Probe_Oxy\\.csv$",
+    "table": {
+     "kind": "csv",
+     "sep": "\t",
+     "header": true,
+     "fs": 10,
+     "fs_source": "release README Introduction.pdf (text copy lane 7 tables inspect/papers_T2/zym_intro.txt): \"A continuous wave, multichannel NIRS system (ETG-4000 Optical Topography System; Hitachi Medical Co., Japan) with a temporal resolution of 10 Hz\"; same sentence in Goldbeck et al. 2019 Front Hum Neurosci doi 10.3389/fnhum.2018.00540 (PMC6339902); cross-check 4,400 rows / 10 Hz = 440 s vs README '7min resting state measurement'",
+     "columns": "^CH\\d+$",
+     "channel_regex": "^CH(\\d+)$",
+     "kind_map": {
+      "HbO": "."
+     },
+     "marker_col": "Mark"
+    }
+   },
+   "deoxy": {
+    "regex": "_Probe_Deoxy\\.csv$",
+    "table": {
+     "kind": "csv",
+     "sep": "\t",
+     "header": true,
+     "fs": 10,
+     "fs_source": "release README Introduction.pdf (text copy lane 7 tables inspect/papers_T2/zym_intro.txt): \"A continuous wave, multichannel NIRS system (ETG-4000 Optical Topography System; Hitachi Medical Co., Japan) with a temporal resolution of 10 Hz\"; same sentence in Goldbeck et al. 2019 Front Hum Neurosci doi 10.3389/fnhum.2018.00540 (PMC6339902); cross-check 4,400 rows / 10 Hz = 440 s vs README '7min resting state measurement'",
+     "columns": "^CH\\d+$",
+     "channel_regex": "^CH(\\d+)$",
+     "kind_map": {
+      "HbR": "."
+     }
+    }
+   }
+  }
+ },
+ "table": {
+  "kind": "csv",
+  "sep": "\t",
+  "header": true,
+  "fs": 10,
+  "fs_source": "release README Introduction.pdf (text copy lane 7 tables inspect/papers_T2/zym_intro.txt): \"A continuous wave, multichannel NIRS system (ETG-4000 Optical Topography System; Hitachi Medical Co., Japan) with a temporal resolution of 10 Hz\"; same sentence in Goldbeck et al. 2019 Front Hum Neurosci doi 10.3389/fnhum.2018.00540 (PMC6339902); cross-check 4,400 rows / 10 Hz = 440 s vs README '7min resting state measurement'",
+  "columns": "^CH\\d+$",
+  "channel_regex": "^CH(\\d+)$",
+  "kind_map": {
+   "HbO": "."
+  },
+  "marker_col": "Mark"
+ },
+ "subject_regex": "RS_VP(\\d+)_",
+ "task": "rest",
+ "sidecar_meta": {
+  "ManufacturerName": "Hitachi",
+  "Model": "ETG-4000"
+ },
+ "table_note": "Hitachi ETG-4000 HBA export without the header block: tab-separated, header 'Probe1(Oxy)|Probe1(Deoxy)' (sample counter), CH1..CH52, Mark; HbO and HbR of one 7-min resting-state run in two files RS_VP<nn>_Probe_<Oxy|Deoxy>.csv (README: \"fNIRS_rawdata: oxy & deoxy timecourses of 7-min resting state for all 43 partcipants\"; \"The system consisted of 52 channels\").",
+ "known_gaps": [
+  "52-channel list CH1..CH52 (Hitachi 3x11 probe): source/detector indices are the channel numbers; channel coordinates (script_matlab/KoordsRecoded.txt) and the channel mapping (Nodlabels.txt) not converted",
+  "signal unit not stated in the files -> n/a; probe wavelengths not stated in the release",
+  "Mark column codes (non-zero samples) kept as trial_type codes; meaning not stated in the release (taken from the Oxy file)",
+  "participant data VPdata.sav not converted"
+ ],
+ "known_issues": [
+  "The release does not state the unit of the HbO/HbR values: channels.tsv gives units n/a and the values are stored as released (their magnitudes alone do not identify the unit)"
+ ]
+}

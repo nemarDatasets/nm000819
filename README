@@ -61,3 +61,9 @@ Resting state functional connectivy (FC) of posterior cortical brain areas was a
 - Mark column codes (non-zero samples) kept as trial_type codes; meaning not stated in the release (taken from the Oxy file).
 - participant data VPdata.sav not converted.
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/dataverse_10.17026_dans-zym-vewk/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/qc/: unit check NOT_STATED (hbo: unit as released, not stated (magnitudes suggest uM); hbr: unit as released, not stated (magnitudes suggest uM)); channel layout CONSISTENT, 0 outlier recordings.
+- sourcedata/paper/10.3389_fnhum.2018.00540.pdf: open-access PDF of the paper (CC-BY).

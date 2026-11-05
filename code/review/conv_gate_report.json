@@ -1,0 +1,47 @@
+{
+ "id": "dataverse_10_17026_dans_zym_vewk",
+ "cid": "dataverse:10.17026/dans-zym-vewk",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 1206,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 817,
+   "warning:JSON_KEY_RECOMMENDED": 388,
+   "warning:TOO_FEW_AUTHORS": 1
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 43,
+  "ok": 43,
+  "data_exact": 43,
+  "n_times_ok": 43,
+  "time_equal": 43,
+  "mne_ok": 0
+ },
+ "events": {
+  "expected": 86,
+  "tsv": 86,
+  "src_stim_rows": 86,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0,
+  "onsets_beyond_recording": 0,
+  "onset_unparsable": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 264,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 264,
+ "bytes": 173314533,
+ "subjects": 43,
+ "hours": 5.256,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

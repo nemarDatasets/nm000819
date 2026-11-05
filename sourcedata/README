@@ -1,0 +1,23 @@
+# sourcedata of this private NEMAR copy
+
+## dataverse_10.17026_dans-zym-vewk/: the original release, exactly as downloaded
+
+- Source: dataverse dataverse:10.17026/dans-zym-vewk, DOI https://doi.org/10.17026/dans-zym-vewk, URL https://doi.org/10.17026/DANS-ZYM-VEWK
+- Title (repository metadata): The positive brain. Behavioral and fNIRS data (resting state cortical FC)
+- Retrieved: 2026-11-03T23:40:13Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
+- Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/); see LICENCE-source.txt.
+- Files: 103 of 103 original files (150,744,579 of 150,744,579 bytes), same relative paths as released. Archives are kept as released (not unpacked).
+- Checksums: dataverse_10.17026_dans-zym-vewk/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_none": 103}.
+- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 2 files) are not part of the release and are not included.
+
+## Privacy screen of the original files
+
+Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
+- Left out: 0 files (0 bytes); reasons (files): none. List: dataverse_10.17026_dans-zym-vewk/EXCLUDED.tsv.
+- Dates and times: 3 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
+- The BIDS validator does not read sourcedata/.
+
+## paper/
+
+- 10.3389_fnhum.2018.00540.pdf: The Positive Brain – Resting State Functional Connectivity in Highly Vital and Flourishing Individuals (https://doi.org/10.3389/fnhum.2018.00540), publishedVersion, licence CC-BY; licence statement and source in paper/LICENSE.txt.
+

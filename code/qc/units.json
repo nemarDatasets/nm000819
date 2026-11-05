@@ -1,0 +1,92 @@
+{
+ "id": "dataverse_10_17026_dans_zym_vewk",
+ "qc_version": "qc-1",
+ "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/dataverse_10_17026_dans_zym_vewk/bids",
+ "n_recordings": 43,
+ "n_read": 43,
+ "read_errors": [],
+ "by_type": {
+  "hbo": {
+   "recordings": 43,
+   "verdict": "NOT_STATED",
+   "verdict_counts": {
+    "NOT_STATED": 43
+   },
+   "reasons": {
+    "unit as released, not stated": 43
+   },
+   "units_channels_tsv": {
+    "n/a": 2236
+   },
+   "units_snirf": {
+    "none": 2236
+   },
+   "median_channel_sd_p50": 0.110605,
+   "median_channel_sd_range": [
+    0.0586926,
+    0.237862
+   ],
+   "median_level_p50": 0.051475,
+   "magnitude_suggests": {
+    "uM": 43
+   },
+   "flag_examples": []
+  },
+  "hbr": {
+   "recordings": 43,
+   "verdict": "NOT_STATED",
+   "verdict_counts": {
+    "NOT_STATED": 43
+   },
+   "reasons": {
+    "unit as released, not stated": 43
+   },
+   "units_channels_tsv": {
+    "n/a": 2236
+   },
+   "units_snirf": {
+    "none": 2236
+   },
+   "median_channel_sd_p50": 0.0512165,
+   "median_channel_sd_range": [
+    0.0215036,
+    0.134847
+   ],
+   "median_level_p50": -0.03265,
+   "magnitude_suggests": {
+    "uM": 43
+   },
+   "flag_examples": []
+  }
+ },
+ "sampling": {
+  "sfreq_sidecar": {
+   "10.0": 43
+  },
+  "n_mismatch_gt1pct": 0,
+  "max_rel_err": 0.0,
+  "time_unit": {
+   "s": 43
+  },
+  "n_time_not_increasing": 0,
+  "n_time_gaps": 0,
+  "n_duration_mismatch": 0,
+  "examples": []
+ },
+ "events": {
+  "recordings_with_events_tsv": 43,
+  "events_total": 86,
+  "n_nonnumeric_onset": 0,
+  "n_before_start": 0,
+  "n_after_end": 0,
+  "n_end_after_recording": 0,
+  "recordings_units_suspect": {},
+  "examples_outside": []
+ },
+ "problems": [
+  "hbo: unit as released, not stated (magnitudes suggest uM)",
+  "hbr: unit as released, not stated (magnitudes suggest uM)"
+ ],
+ "verdict": "NOT_STATED",
+ "seconds": 17.0
+}
