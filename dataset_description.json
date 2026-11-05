@@ -1,5 +1,5 @@
 {
-  "Name": "The positive brain. Behavioral and fNIRS data (resting state cortical FC)",
+  "Name": "Resting-state fNIRS functional connectivity in highly vital and flourishing adults (Goldbeck et al. 2019)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC0-1.0",

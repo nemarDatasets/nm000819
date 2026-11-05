@@ -732,6 +732,12 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
         if os.path.exists(os.path.join(qd, b)):
             code_files.append((f'code/qc/{b}', os.path.join(qd, b)))
     rep['qc'] = os.path.exists(os.path.join(qd, 'units.json'))
+    # one-command processing (MNE-BIDS-Pipeline has no fNIRS channel types: same-style config + fnirs_pipeline.py)
+    proc = processing_config(pid, tree, qd)
+    wfile(files_dir, 'code/processing/config.py', proc)
+    wfile(files_dir, 'code/processing/fnirs_pipeline.py', open(os.path.join(HERE, 'fnirs_pipeline.py'), encoding='utf-8').read())
+    wfile(files_dir, 'code/processing/README', PROC_README)
+    rep['processing'] = True
     # privacy screen of every new file; failing files are left out (listed)
     left = []
     for tp, p in code_files:
@@ -764,6 +770,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
                    '- pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.',
                    '- review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.',
                    '- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv, PNG plots); see qc/README.',
+                   '- processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.',
                    '- summary.json: conversion summary written by the converter.']
     if left:
         readme_code.append(f'- Left out by the privacy screen ({len(left)} files): ' + '; '.join(f'{a} ({",".join(b)})' for a, b in left)[:1500])
@@ -775,6 +782,13 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     readme = show(tree, base, 'README') or open(os.path.join(tree, 'README'), encoding='utf-8').read()
     changes = show(tree, base, 'CHANGES')
     ddj = json.loads(show(tree, base, 'dataset_description.json') or open(os.path.join(tree, 'dataset_description.json')).read())
+    new_name = lookup_name(pid)
+    old_name = ddj.get('Name')
+    if new_name and new_name != old_name:
+        ddj['Name'] = new_name
+        rep['name_changed'] = [old_name, new_name]
+        if readme.startswith('# ' + (old_name or '') + '\n'):
+            readme = '# ' + new_name + '\n' + readme[len('# ' + old_name + '\n'):]
     cur = current_version(changes) or '1.0.0'
     new = bump(cur)
     rep['version_from'], rep['version_to'] = cur, new
@@ -792,6 +806,11 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
         entry.append(f'  - sourcedata/paper/ added: open-access PDF of the paper (licence {paper["licence"]}, see paper/LICENSE.txt).')
     if rep['qc']:
         entry.append(f'  - code/qc/ added: {qc_line}.')
+    entry.append('  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: '
+                 'one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, '
+                 'scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.')
+    if rep.get('name_changed'):
+        entry.append(f'  - Name changed to "{rep["name_changed"][1]}" (was "{rep["name_changed"][0]}").')
     prev_man = show(tree, base, f'sourcedata/{srcname}/MANIFEST.tsv')
     if prev_man is not None:
         # amendment of an earlier enrich commit: list what changed in sourcedata/ instead of 'added'
@@ -807,7 +826,11 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
             entry.append(f'  - {len(old - now)} files no longer listed (see EXCLUDED.tsv).')
         if paper.get('decision') == 'included' and show(tree, base, f'sourcedata/paper/{paper["pdf"]}') is None:
             entry.append(f'  - sourcedata/paper/ added: open-access PDF of the paper (licence {paper["licence"]}, see paper/LICENSE.txt).')
-        entry.append('  - code/ and code/qc/ refreshed with the current enrich/QC scripts and reports.')
+        entry.append('  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.')
+        if rep.get('name_changed'):
+            entry.append(f'  - Name changed to "{rep["name_changed"][1]}" (was "{rep["name_changed"][0]}").')
+        if not rep.get('amend_readded') and not rep.get('amend_removed'):
+            entry[1] = f'  - sourcedata/{srcname}/ unchanged ({rep["sourcedata_files"]} files).'
     if changes:
         ch_new = '\n'.join(entry) + '\n\n' + changes.lstrip('\n')
     else:
@@ -817,6 +840,7 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
            f'- sourcedata/{srcname}/: the original release files exactly as downloaded (see sourcedata/README for origin, '
            'retrieval date, checksums, licence and the files left out by the privacy screen).',
            '- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.',
+           '- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.',
            f'- code/qc/: {qc_line or "not available"}.']
     if paper.get('decision') == 'included':
         add.append(f'- sourcedata/paper/{paper["pdf"]}: open-access PDF of the paper ({paper["licence"]}).')
@@ -847,6 +871,79 @@ def prepare(pid, stage, tree=None, workers=8, papers_dir=None, qc_dir=None, revi
     with open(os.path.join(stage, 'report.json'), 'w') as fh:
         json.dump(rep, fh, indent=1)
     return rep
+
+
+NAMES = f'{R6}/names/names.tsv'
+
+
+def lookup_name(pid):
+    try:
+        for r in csv.DictReader(open(NAMES, encoding='utf-8'), delimiter='\t'):
+            if r['dataset_id'] == pid and r.get('new_name', '').strip():
+                return r['new_name'].strip()
+    except OSError:
+        pass
+    return None
+
+
+PROC_README = '''# code/processing: one-command fNIRS processing
+
+MNE-BIDS-Pipeline (https://mne.tools/mne-bids-pipeline) only processes MEG/EEG (ch_types meg, mag, grad, eeg), so this
+copy carries a config file in the same style (config.py) and a small runner built on MNE / MNE-BIDS:
+
+    pip install mne mne-bids h5py          # optional: mne-nirs for short-channel regression
+    python code/processing/fnirs_pipeline.py --config code/processing/config.py
+
+Steps per recording: read with mne_bids, raw intensity -> optical density, scalp-coupling index (channels below
+sci_threshold marked bad), TDDR motion correction, modified Beer-Lambert law (ppf), optional short-channel regression,
+band-pass l_freq..h_freq, events from events.tsv, epochs (epochs_tmin..epochs_tmax, baseline) and evoked responses.
+Outputs go to derivatives/fnirs-pipeline/ (raw *_proc-haemo_raw.fif, *_epo.fif, *_ave.fif, *_qc.json, summary.json).
+config.py lists this dataset's tasks and event types; edit it (conditions, windows, filters) for a given analysis.
+'''
+
+
+def processing_config(pid, tree, qd):
+    tasks, ttypes, types = set(), Counter(), Counter()
+    for fn in glob.glob(os.path.join(tree, 'sub-*', '**', '*_nirs.snirf'), recursive=True):
+        m = re.search(r'_task-([A-Za-z0-9]+)', os.path.basename(fn))
+        if m:
+            tasks.add(m.group(1))
+    for fn in glob.glob(os.path.join(tree, 'sub-*', '**', '*_events.tsv'), recursive=True)[:400]:
+        try:
+            for r in csv.DictReader(open(fn, encoding='utf-8'), delimiter='\t'):
+                if r.get('trial_type') not in (None, '', 'n/a'):
+                    ttypes[r['trial_type']] += 1
+        except (OSError, csv.Error, UnicodeDecodeError):
+            pass
+    short = False
+    hb = False
+    try:
+        c = json.load(open(os.path.join(qd, 'channels.json')))
+        short = any(k not in ('0', 'None') for k in c.get('short_pairs', {}))
+        tc = c.get('channel_types_total', {})
+        hb = bool(tc) and not any(k in tc for k in ('raw', 'od'))
+    except (OSError, ValueError):
+        pass
+    conds = [k for k, _ in ttypes.most_common(40)]
+    rest = bool(tasks) and all(re.search(r'(?i)rest', t) for t in tasks)
+    L = [f'# MNE-BIDS-Pipeline-style settings for {pid} (generated by the enrich lane; edit for your analysis).',
+         '# Run: python code/processing/fnirs_pipeline.py --config code/processing/config.py', '',
+         "bids_root = '../..'                 # this deposit's root, relative to this file",
+         'deriv_root = None                   # default: <bids_root>/derivatives/fnirs-pipeline',
+         "subjects = 'all'", "sessions = 'all'",
+         f'task = {sorted(tasks)!r}' if len(tasks) != 1 else f'task = {sorted(tasks)[0]!r}',
+         "runs = 'all'",
+         f'conditions = {conds!r}' + ('   # trial_type values in events.tsv' if conds else '   # no trial_type values in events.tsv'),
+         f'task_is_rest = {rest}',
+         'epochs_tmin = -5.0', 'epochs_tmax = 15.0', 'baseline = (None, 0)',
+         'l_freq = 0.01', 'h_freq = 0.5',
+         'sci_threshold = 0.5                 # scalp-coupling index; only applied to raw intensity / OD data',
+         'tddr = True', 'ppf = 6.0',
+         f'short_channel_regression = {short}   # needs mne-nirs; {"short channels found by code/qc" if short else "no short channels found by code/qc"}',
+         'reject = None',
+         f'hb_already = {hb}                 # True: the files hold HbO/HbR already (OD / Beer-Lambert steps skipped)',
+         'n_jobs = 1', '']
+    return '\n'.join(L)
 
 
 def qc_readme(u, c):

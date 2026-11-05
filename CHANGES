@@ -1,3 +1,8 @@
+1.0.2
+  - sourcedata/dataverse_10.17026_dans-zym-vewk/ unchanged (103 files).
+  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
+  - Name changed to "Resting-state fNIRS functional connectivity in highly vital and flourishing adults (Goldbeck et al. 2019)" (was "The positive brain. Behavioral and fNIRS data (resting state cortical FC)").
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (103 files, 150,744,579 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 8c75b92dc1, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
