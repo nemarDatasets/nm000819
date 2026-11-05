@@ -1,0 +1,50 @@
+{
+  "facts": {
+    "wavelengths": {
+      "value": [
+        695,
+        830
+      ],
+      "confidence": "device-spec",
+      "source": "Scholkmann et al. 2014 NeuroImage 85:6-27 \"A review on continuous wave fNIRS ... instrumentation\" Table 1 (compiled from company websites), https://www.zora.uzh.ch/server/api/core/bitstreams/06118426-c9d5-412c-ad3f-fc27b26ab993/content ; https://www.hitachi-medical-systems.eu/products-and-services/optical-topography/etg-4100/etg-4100.html",
+      "quote": "D5 | ETG-4000 | (Hitachi), Japan | 10 | 18 | 8 | f | 20/30 | Laser | 695, 830 | APD | Raw | ... D6 | ETG-7100 | (Hitachi), Japan | 10 | 40 | 40 | f | 20/30 | Laser | 695, 830 || Light source: Laser diodes of two wavelengths (695nm and 830 nm) measure oxy- and deoxy-hemoglobin s",
+      "note": "device named in paper PMC6339902: \"ETG-4000 Optical Topography System; Hitachi Medical Co.\" - nominal ETG-4000 wavelengths; release CSVs have no header"
+    },
+    "hb_unit": {
+      "value": "mM*mm",
+      "confidence": "software-convention",
+      "source": "https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sutoko et al. 2018 Neurophotonics 5(4):045001, doi:10.1117/1.NPh.5.4.045001, PMC6181242 (Hitachi R&D authors; Europe PMC fullTextXML)",
+      "quote": "plttyp{2}='dCHb [mM mm]';  |  \"...they set a flag when a difference of amplitude between two consecutive samples was higher than 0.1 mmol mm.\" || the detected optical density data were converted into the product of hemoglobin concentration change and optical path length, which we define as ΔCO2H",
+      "note": "Hitachi ETG Hb exports carry no unit line; the vendor convention (Hitachi POTATo platform + Hitachi-author papers) is mM*mm (concentration change x unknown optical path length). Magnitude is consistent (median |x| ~0.05-0.3) but cannot by itself separate mM*mm from uM. Not convertible to M without a path length. Release CSVs are header-less Hitachi Hb exports (Probe1(Oxy) CH1..CH52 Mark); first-row values ~0.01-0.09."
+    },
+    "sampling_frequency": {
+      "value": 10,
+      "confidence": "paper",
+      "source": "PMC6339902 (Goldbeck et al. 2019, Front Hum Neurosci, doi:10.3389/fnhum.2018.00540)",
+      "quote": "We used a continuous wave, multichannel NIRS system (ETG-4000 Optical Topography System; Hitachi Medical Co., Japan) with a temporal resolution of 10 Hz."
+    },
+    "device": {
+      "value": "Hitachi ETG-4000",
+      "confidence": "paper",
+      "source": "PMC6339902",
+      "quote": "ETG-4000 Optical Topography System; Hitachi Medical Co., Japan"
+    },
+    "path_length": {
+      "value": {
+        "sd_distance_mm": 30,
+        "dpf": null
+      },
+      "confidence": "paper",
+      "source": "PMC6339902",
+      "quote": "The distance between channels was 3 cm."
+    }
+  },
+  "confidence_classes": {
+    "stated": "stated by the data release",
+    "paper": "stated by the associated paper",
+    "device-spec": "from the device specification, not the dataset",
+    "software-convention": "from the documented export convention of the software, not the dataset",
+    "derived-from-data": "derived from the data, not stated by the release"
+  },
+  "rule": "Find missing facts in the release, paper, device specification, software convention or data; record source, quote and confidence; never invent a value"
+}

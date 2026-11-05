@@ -13,7 +13,7 @@
   "GeneratedBy": [
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
-      "Version": "8c75b92dc1",
+      "Version": "518b640682",
       "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
@@ -24,5 +24,6 @@
       "URL": "https://doi.org/10.17026/DANS-ZYM-VEWK"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnhum.2018.00540)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnhum.2018.00540).",
+  "DatasetVersion": "1.0.3"
 }
