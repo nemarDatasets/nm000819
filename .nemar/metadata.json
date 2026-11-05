@@ -1,0 +1,68 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "F. Goldbeck": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17026/dans-zym-vewk",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fnhum.2018.00540",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000819",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000819",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "The positive brain. Behavioral and fNIRS data (resting state cortical FC)",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "165 MB (44 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Resting-state functional connectivity of posterior cortical brain areas was measured with functional near-infrared spectroscopy (fNIRS) in 43 participants. Participants were grouped by level of flourishing and subjective vitality (high vs. normal). This copy is a BIDS-NIRS (SNIRF) conversion of the public DANS release, containing 7-minute resting-state HbO/HbR recordings.",
+  "methods_description": "Recordings were acquired with a Hitachi ETG-4000 continuous-wave multichannel NIRS system (52 channels, 10 Hz temporal resolution) during a 7-minute resting-state run. Oxy and deoxy hemoglobin time courses were converted to SNIRF without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "functional connectivity"
+    },
+    {
+      "term": "flourishing"
+    },
+    {
+      "term": "subjective vitality"
+    },
+    {
+      "term": "positive psychology"
+    }
+  ],
+  "source_hash": "8180ca4582c4101a33747a379d0ccb28175b4eaebff6668aa53c91afd85ab290"
+}
