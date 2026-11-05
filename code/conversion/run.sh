@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Re-run the BIDS conversion of dataverse_10_17026_dans_zym_vewk from sourcedata/dataverse_10.17026_dans-zym-vewk/ (converter commit 8c75b92dc1).
+# Re-run the BIDS conversion of dataverse_10_17026_dans_zym_vewk from sourcedata/dataverse_10.17026_dans-zym-vewk/ (converter commit 518b640682).
 # usage: bash code/conversion/run.sh <deposit root (this dataset)> <new output dir> [work dir]
 # Needs python 3.12 with code/conversion/requirements.txt. The converter reads the census record of the release
 # (code/conversion/inputs/); reproduce.py points it at sourcedata/dataverse_10.17026_dans-zym-vewk/ instead of the campaign path
@@ -9,4 +9,4 @@ ROOT=$(cd "$1" && pwd); OUT=$2; WORK=${3:-$(mktemp -d)}
 HERE=$ROOT/code/conversion
 cd "$HERE/scripts"
 python "$HERE/reproduce.py" --id dataverse_10_17026_dans_zym_vewk --source "$ROOT/sourcedata/dataverse_10.17026_dans-zym-vewk" --inputs "$HERE/inputs" \
-  --out "$OUT" --work "$WORK" --config "fnirs_bids/configs/dataverse_10_17026_dans_zym_vewk.json" --commit 8c75b92dc1
+  --out "$OUT" --work "$WORK" --config "fnirs_bids/configs/dataverse_10_17026_dans_zym_vewk.json" --commit 518b640682

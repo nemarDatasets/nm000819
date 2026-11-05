@@ -2,9 +2,9 @@
 
 ## Units (units.json)
 
-- Verdict: NOT_STATED (43 of 43 recordings read).
-- hbo: NOT_STATED in 43 recordings; declared units channels.tsv {"n/a": 2236}, SNIRF {"none": 2236}; median channel SD 0.110605; magnitudes suggest {"uM": 43}; unit as released, not stated
-- hbr: NOT_STATED in 43 recordings; declared units channels.tsv {"n/a": 2236}, SNIRF {"none": 2236}; median channel SD 0.0512165; magnitudes suggest {"uM": 43}; unit as released, not stated
+- Verdict: FLAG (43 of 43 recordings read).
+- hbo: FLAG in 43 recordings; declared units channels.tsv {"mM.mm": 2236}, SNIRF {"none": 2236}; median channel SD 0.110605; magnitudes suggest {"uM": 43}; declared unit implies median SD 116 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); declared unit implies median SD 92.9 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)
+- hbr: FLAG in 43 recordings; declared units channels.tsv {"mM.mm": 2236}, SNIRF {"none": 2236}; median channel SD 0.0512165; magnitudes suggest {"uM": 22}; declared unit implies median SD 103 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); declared unit implies median SD 89.3 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)
 - Sampling: sidecar SamplingFrequency {"10.0": 43}; 0 recordings differ >1% from the SNIRF time vector; time unit {"s": 43}.
 - Events: 86 events in 43 events.tsv; 0 after the end, 0 before the start; onset units suspect: {}.
 - Declared units are kept as released: a unit is only corrected when the source states it; otherwise "unit as released, not stated".
@@ -12,7 +12,7 @@
 ## Channels (channels.json, recordings.tsv, PNG)
 
 - Channels per recording: {"104": 43}; subjects 43; recordings per subject {"1": 43}.
-- Sources used {"52": 43}, detectors used {"52": 43}, S-D pairs {"52": 43}, wavelengths {"none": 43}.
+- Sources used {"52": 43}, detectors used {"52": 43}, S-D pairs {"52": 43}, wavelengths {"695,830": 43}.
 - Channel types: {"hbo": 2236, "hbr": 2236}; short channels (pairs per recording): {"0": 43} ({"3D distance < 15 mm": 43}).
 - Layout: CONSISTENT (1 layouts, main layout in 1.0 of recordings).
 - Signal: {"n_channels_total": 4472, "pct_channels_flat_gt50": 0.0, "pct_channels_nan_gt50": 0.537, "pct_channels_saturated_gt5": 0.045, "sci_median_of_recordings": null, "cardiac_frac_median_of_recordings": 0.195609}.

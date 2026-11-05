@@ -2,8 +2,8 @@
 
 - cid: dataverse:10.17026/dans-zym-vewk | family: table | census format: generic:csv | device: unknown | licence: CC0-1.0 | census hours unknown | census participants 43
 - BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/dataverse_10_17026_dans_zym_vewk/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/4eab3d511d/scripts/fnirs_bids (commit 4eab3d511d)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/4eab3d511d/scripts/fnirs_bids/configs/dataverse_10_17026_dans_zym_vewk.json
+- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/8c75b92dc1/scripts/fnirs_bids (commit 8c75b92dc1)
+- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/8c75b92dc1/scripts/fnirs_bids/configs/dataverse_10_17026_dans_zym_vewk.json
 
 ## Gate report
 ```json
@@ -47,7 +47,7 @@
   "tokens_checked": 0
  },
  "files": 264,
- "bytes": 173314133,
+ "bytes": 173314533,
  "subjects": 43,
  "hours": 5.256,
  "verdict": "GATE_OK",
@@ -66,6 +66,10 @@
 - aggregates over recordings: {'data_exact': 43, 'time_equal': 43, 'mne_ok': 0, 'optodes_differ_from_first_run': 0, 'pos_dim_0': 43, 'events_from_reader_stim': 43}
 
 ## Tree (top level + first subject; tree total 264 files)
+- .bidsignore
+- .git
+- .gitignore
+- .nemar
 - README
 - code
 - dataset_description.json
@@ -87,10 +91,6 @@
 - sub-14
 - sub-15
 - sub-16
-- sub-17
-- sub-18
-- sub-19
-- sub-20
 
 ## dataset_description.json
 ```
@@ -109,7 +109,7 @@
   "GeneratedBy": [
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
-      "Version": "4eab3d511d",
+      "Version": "8c75b92dc1",
       "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
@@ -224,6 +224,11 @@ Resting state functional connectivy (FC) of posterior cortical brain areas was a
 - 0 of 43 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
 - Notes from the readers: one recording released as 2 files (oxy, deoxy); channels merged, time from the first file; signal table without a probe layout: source/detector indices are the table channel numbers; time = sample index / 10 Hz (release README Introduction.pdf (text copy lane 7 tables inspect/papers_T2/zym_intro.txt): "A continuous wave, multichannel NIRS system (ETG-4000 Optical Topography System; Hitachi Medical Co., Japan) with a temporal resolution of 10 Hz"; same sentence in Goldbeck et al. 2019 Front Hum Neurosci doi 10.3389/fnhum.2018.00540 (PMC6339902); cross-check 4,400 rows / 10 Hz = 440 s vs README '7min resting state measurement').
+
+## Known issues
+
+- 43 of 43 converted files do not open with mne.io.read_raw_snirf (MNE-Python): the SNIRF files carry no probe wavelengths and mne.io.read_raw_snirf needs at least two (the BIDS validator accepts them).
+- The release does not state the unit of the HbO/HbR values: channels.tsv gives units n/a and the values are stored as released (their magnitudes alone do not identify the unit).
 
 ## Optode positions
 
