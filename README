@@ -1,0 +1,63 @@
+# The positive brain. Behavioral and fNIRS data (resting state cortical FC)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+Resting state functional connectivy (FC) of posterior cortical brain areas was assessed using functional near-infrared spectroscopy (fNIRS) in 43 participants. The participants were grouped according to their level of flourishing (high vs. normal) and subjective vitality (high vs.
+
+## Source
+
+- Repository: dataverse (dataverse:10.17026/dans-zym-vewk)
+- Dataset DOI: https://doi.org/10.17026/dans-zym-vewk
+- URL: https://doi.org/10.17026/DANS-ZYM-VEWK
+- Creators (repository metadata): F. Goldbeck
+- Publication year: 2018
+- Licence stated by the source: CC0-1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+- Associated paper: doi:10.3389/fnhum.2018.00540 (The Positive Brain – Resting State Functional Connectivity in Highly Vital and Flourishing Individuals) [paper link (confirmed, reverse;title)]
+
+## Contents of this copy
+
+- Recordings converted: 43 of 43 selected (table files in the release); subjects: 43; total duration: 5.256 h.
+- fNIRS recording files found by the census, by format: {'table': 86}. Only the table files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 9, 'xml': 4, 'm': 2, 'sav': 1, 'pdf': 1, 'asv': 1}. They stay available from the source repository.
+- Tasks (BIDS task labels): rest.
+- Signal type (census): Hb concentration (table names/headers).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 2236, 'NIRSCWHBR': 2236}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 43 converted subjects. No per-subject demographic table was found in the release, so only participant_id is given.
+- Paper text on participants (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "Using an online questionnaire, 62 individuals were prescreened with regard to the exclusion criteria and their level of Fl and SV."
+
+## Conversion
+
+- signal tables were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR; BIDS types NIRSCWHBO/NIRSCWHBR); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
+- Hitachi ETG-4000 HBA export without the header block: tab-separated, header 'Probe1(Oxy)|Probe1(Deoxy)' (sample counter), CH1..CH52, Mark; HbO and HbR of one 7-min resting-state run in two files RS_VP<nn>_Probe_<Oxy|Deoxy>.csv (README: "fNIRS_rawdata: oxy & deoxy timecourses of 7-min resting state for all 43 partcipants"; "The system consisted of 52 channels").
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 0 of 43 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: one recording released as 2 files (oxy, deoxy); channels merged, time from the first file; signal table without a probe layout: source/detector indices are the table channel numbers; time = sample index / 10 Hz (release README Introduction.pdf (text copy lane 7 tables inspect/papers_T2/zym_intro.txt): "A continuous wave, multichannel NIRS system (ETG-4000 Optical Topography System; Hitachi Medical Co., Japan) with a temporal resolution of 10 Hz"; same sentence in Goldbeck et al. 2019 Front Hum Neurosci doi 10.3389/fnhum.2018.00540 (PMC6339902); cross-check 4,400 rows / 10 Hz = 440 s vs README '7min resting state measurement').
+
+## Known issues
+
+- 43 of 43 converted files do not open with mne.io.read_raw_snirf (MNE-Python): the SNIRF files carry no probe wavelengths and mne.io.read_raw_snirf needs at least two (the BIDS validator accepts them).
+- The release does not state the unit of the HbO/HbR values: channels.tsv gives units n/a and the values are stored as released (their magnitudes alone do not identify the unit).
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- Census position class: (e) none.
+
+## Events
+
+- 86 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+
+## Known gaps
+
+- 52-channel list CH1..CH52 (Hitachi 3x11 probe): source/detector indices are the channel numbers; channel coordinates (script_matlab/KoordsRecoded.txt) and the channel mapping (Nodlabels.txt) not converted.
+- signal unit not stated in the files -> n/a; probe wavelengths not stated in the release.
+- Mark column codes (non-zero samples) kept as trial_type codes; meaning not stated in the release (taken from the Oxy file).
+- participant data VPdata.sav not converted.
+

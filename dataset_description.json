@@ -1,0 +1,28 @@
+{
+  "Name": "The positive brain. Behavioral and fNIRS data (resting state cortical FC)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "F. Goldbeck"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17026/dans-zym-vewk",
+    "https://doi.org/10.3389/fnhum.2018.00540"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "8c75b92dc1",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.17026/dans-zym-vewk",
+      "URL": "https://doi.org/10.17026/DANS-ZYM-VEWK"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnhum.2018.00540)."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "dataverse_10_17026_dans_zym_vewk",
+  "cid": "dataverse:10.17026/dans-zym-vewk",
+  "format": "table",
+  "n_selected": 43,
+  "n_ok": 43,
+  "n_fail": 0,
+  "subjects": 43,
+  "hours": 5.256,
+  "rt_all": true,
+  "converter_commit": "8c75b92dc1"
+}

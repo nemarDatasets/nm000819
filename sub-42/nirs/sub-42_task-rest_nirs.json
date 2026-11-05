@@ -1,0 +1,11 @@
+{
+  "TaskName": "rest",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 104,
+  "NIRSSourceOptodeCount": 52,
+  "NIRSDetectorOptodeCount": 52,
+  "RecordingDuration": 440.0,
+  "RecordingType": "continuous",
+  "Manufacturer": "Hitachi",
+  "ManufacturersModelName": "ETG-4000"
+}
