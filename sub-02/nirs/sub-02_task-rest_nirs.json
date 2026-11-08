@@ -47,5 +47,6 @@
       "Source": "PMC6339902",
       "Quote": "The distance between channels was 3 cm."
     }
-  }
+  },
+  "NIRSPlacementScheme": "montage relative to the 10-20 system, with reference to Pz, T3, T4, over parietal cortex, precuneus, posterior cortical areas (default mode network) (see README)"
 }

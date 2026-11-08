@@ -1,3 +1,10 @@
+1.0.5
+  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit f9eeca66a55a; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
+  - sourcedata/paper/ added: 10.3389_fnhum.2018.00540.txt (CC-BY).
+  - dataset_description.json: EthicsApprovals added (only fields that were missing).
+  - *_nirs.json: NIRSPlacementScheme added to 43 sidecar files (descriptive fields stated by the paper); no value from the data changed.
+  - code/facts.json: facts from the paper/report appended with their provenance.
+
 1.0.4
   - sourcedata/dataverse_10.17026_dans-zym-vewk/ unchanged (103 files).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
