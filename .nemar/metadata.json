@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resting-state fNIRS functional connectivity in highly vital and flourishing adults (Goldbeck et al. 2019)",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 adults, used to assess functional connectivity of posterior cortical areas in relation to flourishing and subjective vitality. Participants were grouped by high versus normal levels of flourishing and vitality. Each participant has one 7-minute resting-state run with oxy- and deoxy-hemoglobin time courses from 52 channels. The files are a BIDS-NIRS (SNIRF) conversion of the public DANS release.",
-  "methods_description": "Data were recorded with a Hitachi ETG-4000 continuous-wave, multichannel NIRS system (52 channels, 3 cm channel distance, 10 Hz sampling rate, wavelengths 695 and 830 nm). Each participant completed a 7-minute resting-state recording. Hemoglobin signals are provided as released, in mM*mm. They were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 adults, used to assess functional connectivity of posterior cortical areas. Participants were grouped by level of flourishing and subjective vitality (high vs. normal). Seven-minute resting-state HbO and HbR time courses were recorded with a 52-channel Hitachi ETG-4000 system at 10 Hz and converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Resting-state recordings of 7 minutes per participant were acquired with a continuous-wave, 52-channel Hitachi ETG-4000 Optical Topography System at 10 Hz (wavelengths 695 and 830 nm, 3 cm channel distance). Oxy- and deoxy-hemoglobin tables were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,15 +23,12 @@
       "term": "flourishing"
     },
     {
-      "term": "vitality"
+      "term": "subjective vitality"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "positive psychology"
     }
   ],
   "related_identifiers": [
@@ -81,5 +78,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "7b9f20d0cd09f88a7e592cd4f3ae2ba23dc9327131cd1bdbe87dcb3e23fcbfc7"
+  "source_hash": "3418a18435a6f6eb69d85cc1139d01340451846bc78abec30cb6cb2eaca75e43"
 }
