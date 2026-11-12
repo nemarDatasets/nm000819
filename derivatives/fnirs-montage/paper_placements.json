@@ -1,0 +1,44 @@
+{
+  "evidence_id": {
+    "Description": "row id (P<n>); source_evidence = the evidence ids of the paper-round file"
+  },
+  "file": {
+    "Description": "deposit file holding the quote (sourcedata/paper/...), or \"paper doi:<doi>\" when the paper was read outside the deposit"
+  },
+  "line": {
+    "Description": "line in that deposit file, or the paper section / table / figure"
+  },
+  "kind": {
+    "Description": "label: a standard_1005 position named by the paper; coordinate: channel coordinates as printed"
+  },
+  "role": {
+    "Description": "source, detector, channel, or probe-region (an anchor of the probe, not an optode position)"
+  },
+  "assigned_to": {
+    "Description": "deposit optode (S<n>/D<n>) or paper channel number the evidence ties the position to"
+  },
+  "x": {
+    "Description": "x",
+    "Units": "mm"
+  },
+  "y": {
+    "Description": "y",
+    "Units": "mm"
+  },
+  "z": {
+    "Description": "z",
+    "Units": "mm"
+  },
+  "space": {
+    "Description": "label rows: standard_1005 template position (fsaverage MRI mm); coordinate rows: the space and registration the paper states, values as printed"
+  },
+  "quote": {
+    "Description": "the paper quote, or the miner's figure reading (figure number, what is labelled, how read)"
+  },
+  "relation": {
+    "Description": "anchor rows: at / aligned_with / centred_on / between, as the evidence states"
+  },
+  "probe_part": {
+    "Description": "anchor rows: the part of the probe the evidence places (as written)"
+  }
+}

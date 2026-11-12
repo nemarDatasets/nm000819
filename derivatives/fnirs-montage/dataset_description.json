@@ -1,0 +1,22 @@
+{
+  "Name": "fnirs-montage: optode and channel positions of nm000819 stated in its papers (T7p)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "geomd0 (fNIRS geometry lane)",
+      "Version": "geomd0_v35",
+      "Description": "Positions read from the dataset's papers in the paper round (evidence rows with quotes or figure readings); 10-05 labels at standard_1005 template positions; channel coordinates as printed. T7p, heuristic. Raw files unchanged.",
+      "CodeManifestSHA256": "4a52d7dc58e6a7649e6d8243dd3b9d4033a656c96c5c6fbe7dcee7e9ab1995f8"
+    }
+  ],
+  "DatasetLinks": {
+    "raw": "../../"
+  },
+  "SourceDatasets": [
+    {
+      "URL": "bids:raw:",
+      "Version": "c222e8427a2257078906f3603a225a1ff3ee18f3"
+    }
+  ]
+}
