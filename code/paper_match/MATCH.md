@@ -2,7 +2,7 @@
 
 - Paper: Florens Goldbeck (first author) (2019). The Positive Brain – Resting State Functional Connectivity in Highly Vital and Flourishing Individuals. Frontiers in Human Neuroscience. https://doi.org/10.3389/fnhum.2018.00540
 - Association: confirmed (data statement: DANS record 'The positive brain. Behavioral and fNIRS data (resting state cortical FC)' with an Introduction.pdf repeating the paper's methods / [...]; N: 43 participants / deposit 43 sub-* folders; task: 7-min eyes-closed resting state / deposit TaskName rest; device: Hitachi ETG-4000, 10 Hz, 52 channels / deposit Hitachi ETG-4000, 10 Hz, 52 pairs; authors: Goldbeck F. et al. (Front Hum Neurosci 2019) / deposit Authors: F. Goldbeck).
-- Match made by the facts lane against commit f9eeca66a55ae25fc12a9da60522829736f83534; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit f9eeca66a55a of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
