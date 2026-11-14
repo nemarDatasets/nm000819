@@ -28,5 +28,10 @@
   "DatasetVersion": "1.0.3",
   "EthicsApprovals": [
     "The protocol was approved by the ‘Ethics Committee at the University Hospital and University of Tübingen.’"
+  ],
+  "Funding": [
+    "Milton Erickson Gesellschaft für klinische Hypnose e.V.",
+    "IZKF Tübingen (Junior Research Group 2115-0-0)",
+    "Stiftung der deutschen Wirtschaft (sdw) GmbH"
   ]
 }

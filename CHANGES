@@ -1,3 +1,6 @@
+1.0.9
+  - Funding added: funders and grant numbers as printed in the associated paper (doi:10.3389/fnhum.2018.00540)
+
 1.0.8
   - Name changed to "Resting-state fNIRS connectivity in adults with high or normal flourishing and vitality (Goldbeck et al. 2019)" (was "Resting-state fNIRS functional connectivity in highly vital and flourishing adults (Goldbeck et al. 2019)")
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
