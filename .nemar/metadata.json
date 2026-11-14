@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Resting-state fNIRS functional connectivity in highly vital and flourishing adults (Goldbeck et al. 2019)",
-  "description": "This dataset contains resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 adults, used to assess functional connectivity of posterior cortical areas. Participants were grouped by level of flourishing and subjective vitality (high vs. normal). Seven-minute resting-state HbO and HbR time courses were recorded with a 52-channel Hitachi ETG-4000 system at 10 Hz and converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "Resting-state recordings of 7 minutes per participant were acquired with a continuous-wave, 52-channel Hitachi ETG-4000 Optical Topography System at 10 Hz (wavelengths 695 and 830 nm, 3 cm channel distance). Oxy- and deoxy-hemoglobin tables were converted to SNIRF 1.1 without filtering or resampling.",
+  "title": "Resting-state fNIRS connectivity in adults with high or normal flourishing and vitality (Goldbeck et al. 2019)",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 adults, grouped by high versus normal levels of flourishing and subjective vitality. Seven-minute resting-state runs were acquired over posterior cortical areas with a 52-channel Hitachi ETG-4000 system at 10 Hz to assess functional connectivity. This BIDS-NIRS (SNIRF) copy contains oxy- and deoxyhemoglobin time courses converted from the public DANS release.",
+  "methods_description": "Continuous-wave multichannel fNIRS (Hitachi ETG-4000, 52 channels, 695 and 830 nm, 10 Hz, 3 cm channel distance) was recorded for 7 minutes of resting state per participant. Oxy- and deoxyhemoglobin tables were converted to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,7 +23,10 @@
       "term": "flourishing"
     },
     {
-      "term": "subjective vitality"
+      "term": "vitality"
+    },
+    {
+      "term": "positive psychology"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -78,5 +81,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "3418a18435a6f6eb69d85cc1139d01340451846bc78abec30cb6cb2eaca75e43"
+  "source_hash": "5d959a16c82f134045968c62aa5c06cd971a7c868e100da339e5122d80b225cb"
 }
