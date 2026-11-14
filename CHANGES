@@ -1,3 +1,8 @@
+1.0.8
+  - Name changed to "Resting-state fNIRS connectivity in adults with high or normal flourishing and vitality (Goldbeck et al. 2019)" (was "Resting-state fNIRS functional connectivity in highly vital and flourishing adults (Goldbeck et al. 2019)")
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+
 1.0.7
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
