@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resting-state fNIRS connectivity in adults with high or normal flourishing and vitality (Goldbeck et al. 2019)",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 adults, grouped by high versus normal levels of flourishing and subjective vitality. Seven-minute resting-state runs were acquired over posterior cortical areas with a 52-channel Hitachi ETG-4000 system at 10 Hz to assess functional connectivity. This BIDS-NIRS (SNIRF) copy contains oxy- and deoxyhemoglobin time courses converted from the public DANS release.",
-  "methods_description": "Continuous-wave multichannel fNIRS (Hitachi ETG-4000, 52 channels, 695 and 830 nm, 10 Hz, 3 cm channel distance) was recorded for 7 minutes of resting state per participant. Oxy- and deoxyhemoglobin tables were converted to SNIRF without filtering or resampling.",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 adults grouped by level of flourishing and subjective vitality (high vs. normal). Seven-minute resting-state hemoglobin (HbO/HbR) time courses were acquired over posterior cortical areas with a 52-channel Hitachi ETG-4000 system to assess functional connectivity. This is a BIDS-NIRS (SNIRF) conversion of the public DANS release.",
+  "methods_description": "Continuous-wave multichannel NIRS (Hitachi ETG-4000, 52 channels, 10 Hz sampling, wavelengths 695 and 830 nm, 3 cm channel distance) recorded 7-minute resting-state runs. Oxy- and deoxy-hemoglobin changes (mM·mm) were converted from tabular exports to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,12 +26,12 @@
       "term": "vitality"
     },
     {
-      "term": "positive psychology"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "positive psychology"
     }
   ],
   "related_identifiers": [
@@ -81,5 +81,18 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "5d959a16c82f134045968c62aa5c06cd971a7c868e100da339e5122d80b225cb"
+  "funding_references": [
+    {
+      "funder_name": "Milton Erickson Gesellschaft für klinische Hypnose e.V."
+    },
+    {
+      "funder_name": "Stiftung der deutschen Wirtschaft (sdw) GmbH"
+    },
+    {
+      "funder_name": "IZKF Tübingen",
+      "award_number": "2115-0-0",
+      "award_title": "Junior Research Group"
+    }
+  ],
+  "source_hash": "4f4456cb8ec2945a3c604413c2be635fc696f85aff54fd85c9b125a446d171de"
 }
