@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resting-state fNIRS connectivity in adults with high or normal flourishing and vitality (Goldbeck et al. 2019)",
-  "description": "Resting-state fNIRS recordings from 43 adults grouped by level of flourishing and subjective vitality (high vs. normal). Seven-minute resting-state runs were acquired with a 52-channel Hitachi ETG-4000 system over posterior cortical areas, to assess functional connectivity. This copy provides the oxy- and deoxy-hemoglobin time courses converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "Continuous-wave multichannel NIRS (Hitachi ETG-4000, 52 channels, 10 Hz sampling, 3 cm channel distance, wavelengths 695 and 830 nm) recorded 7-minute resting-state runs. HbO and HbR time courses were converted to SNIRF without filtering or resampling.",
+  "description": "Resting-state fNIRS recordings from 43 adults grouped by level of flourishing and subjective vitality (high vs. normal). Functional connectivity of posterior cortical areas was assessed during a 7-minute resting-state run using a 52-channel Hitachi ETG-4000 system. This is a BIDS-NIRS (SNIRF) conversion of the public DANS data release, supporting analysis of cortical functional connectivity in highly vital and flourishing individuals.",
+  "methods_description": "Continuous-wave, multichannel fNIRS (Hitachi ETG-4000, 52 channels, 10 Hz sampling, wavelengths 695 and 830 nm, 3 cm channel distance) recorded oxy- and deoxy-hemoglobin changes during a 7-minute resting-state run in 43 participants. Hemoglobin values are in mM·mm. Original exports were converted to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -89,5 +89,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "633705a44d7dd3b388797c1a42c902782bf9039a4c7649f5d429f45e784a713f"
+  "source_hash": "d9d9fad63041fcc1cea38381a6353e280b5425f9ffc0e8da6c8e59fa4c753654"
 }
