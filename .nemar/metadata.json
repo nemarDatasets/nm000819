@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Resting-state fNIRS connectivity in adults with high or normal flourishing and vitality (Goldbeck et al. 2019)",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 adults grouped by level of flourishing and subjective vitality (high vs. normal). Seven-minute resting-state hemoglobin (HbO/HbR) time courses were acquired over posterior cortical areas with a 52-channel Hitachi ETG-4000 system to assess functional connectivity. This is a BIDS-NIRS (SNIRF) conversion of the public DANS release.",
-  "methods_description": "Continuous-wave multichannel NIRS (Hitachi ETG-4000, 52 channels, 10 Hz sampling, wavelengths 695 and 830 nm, 3 cm channel distance) recorded 7-minute resting-state runs. Oxy- and deoxy-hemoglobin changes (mM·mm) were converted from tabular exports to SNIRF without filtering or resampling.",
+  "description": "Resting-state fNIRS recordings from 43 adults grouped by level of flourishing and subjective vitality (high vs. normal). Seven-minute resting-state runs were acquired with a 52-channel Hitachi ETG-4000 system over posterior cortical areas, to assess functional connectivity. This copy provides the oxy- and deoxy-hemoglobin time courses converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Continuous-wave multichannel NIRS (Hitachi ETG-4000, 52 channels, 10 Hz sampling, 3 cm channel distance, wavelengths 695 and 830 nm) recorded 7-minute resting-state runs. HbO and HbR time courses were converted to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,11 +24,6 @@
     },
     {
       "term": "vitality"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "positive psychology"
@@ -56,6 +51,19 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "Milton Erickson Gesellschaft für klinische Hypnose e.V."
+    },
+    {
+      "funder_name": "Stiftung der deutschen Wirtschaft (sdw) GmbH"
+    },
+    {
+      "funder_name": "IZKF Tübingen",
+      "award_number": "2115-0-0",
+      "award_title": "Junior Research Group"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "fNIRS Dataset",
   "modalities": [
@@ -81,18 +89,5 @@
     ".txt",
     ".zip"
   ],
-  "funding_references": [
-    {
-      "funder_name": "Milton Erickson Gesellschaft für klinische Hypnose e.V."
-    },
-    {
-      "funder_name": "Stiftung der deutschen Wirtschaft (sdw) GmbH"
-    },
-    {
-      "funder_name": "IZKF Tübingen",
-      "award_number": "2115-0-0",
-      "award_title": "Junior Research Group"
-    }
-  ],
-  "source_hash": "4f4456cb8ec2945a3c604413c2be635fc696f85aff54fd85c9b125a446d171de"
+  "source_hash": "633705a44d7dd3b388797c1a42c902782bf9039a4c7649f5d429f45e784a713f"
 }
