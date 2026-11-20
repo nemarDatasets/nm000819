@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Resting-state fNIRS connectivity in adults with high or normal flourishing and vitality (Goldbeck et al. 2019)",
-  "description": "Resting-state fNIRS recordings from 43 adults grouped by level of flourishing (high vs. normal) and subjective vitality (high vs. normal). Cortical functional connectivity of posterior brain areas was assessed during a 7-minute rest period using a 52-channel Hitachi ETG-4000 system. This is a BIDS-NIRS (SNIRF) conversion of the public DANS data release, with oxy- and deoxy-hemoglobin time courses.",
-  "methods_description": "Continuous-wave multichannel fNIRS (Hitachi ETG-4000, 52 channels, 10 Hz sampling, wavelengths 695 and 830 nm, 3 cm channel distance) was recorded during 7 minutes of resting state. Hemoglobin changes are provided as HbO and HbR in mM·mm.",
+  "title": "The positive brain. Behavioral and fNIRS data (resting state cortical FC)",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 participants, used to assess functional connectivity of posterior cortical areas. Participants were grouped by level of flourishing and subjective vitality (high vs. normal). The data were recorded with a 52-channel Hitachi ETG-4000 system during a 7-minute rest, and are provided here as a BIDS-NIRS (SNIRF) conversion of the public DANS release.",
+  "methods_description": "Seven-minute resting-state recordings with a continuous-wave Hitachi ETG-4000 Optical Topography System (52 channels, 10 Hz sampling, 695 and 830 nm, 3 cm channel distance). Oxy- and deoxy-hemoglobin time courses were converted from tabular exports to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,7 +23,7 @@
       "term": "flourishing"
     },
     {
-      "term": "vitality"
+      "term": "subjective vitality"
     },
     {
       "term": "positive psychology"
@@ -87,7 +87,8 @@
     ".snirf",
     ".tsv",
     ".txt",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "86142b922f946cf9a5b71d681d17009e4ee58150fc3e206af66da6a9c60e6253"
+  "source_hash": "9417af1e105abc4539ed471dad7340f1d52f6ab65923ed206173e0bc22920074"
 }
