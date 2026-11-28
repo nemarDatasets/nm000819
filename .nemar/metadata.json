@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The positive brain. Behavioral and fNIRS data (resting state cortical FC)",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 participants, used to assess functional connectivity of posterior cortical areas. Participants were grouped by level of flourishing and subjective vitality (high vs. normal). The data were recorded with a 52-channel Hitachi ETG-4000 system during a 7-minute rest, and are provided here as a BIDS-NIRS (SNIRF) conversion of the public DANS release.",
-  "methods_description": "Seven-minute resting-state recordings with a continuous-wave Hitachi ETG-4000 Optical Topography System (52 channels, 10 Hz sampling, 695 and 830 nm, 3 cm channel distance). Oxy- and deoxy-hemoglobin time courses were converted from tabular exports to SNIRF without filtering or resampling.",
+  "description": "Resting-state functional connectivity of posterior cortical areas was measured with functional near-infrared spectroscopy (fNIRS) in 43 participants. Participants were grouped by level of flourishing and subjective vitality (high vs. normal). This BIDS-NIRS (SNIRF) copy provides processed oxy- and deoxy-hemoglobin time courses from 7-minute resting-state recordings.",
+  "methods_description": "Data were recorded with a Hitachi ETG-4000 continuous-wave, 52-channel NIRS system at 10 Hz during a 7-minute resting-state run per participant. Hemoglobin values (HbO, HbR) are provided as released, in mM*mm, and were converted to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "F. Goldbeck": {}
   },
@@ -23,7 +23,7 @@
       "term": "flourishing"
     },
     {
-      "term": "subjective vitality"
+      "term": "vitality"
     },
     {
       "term": "positive psychology"
@@ -90,5 +90,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "9417af1e105abc4539ed471dad7340f1d52f6ab65923ed206173e0bc22920074"
+  "source_hash": "87ac1b1b88428a737bc3e25f7e0d58cf1c80ce068c09c338fb124f0945dc8368"
 }
