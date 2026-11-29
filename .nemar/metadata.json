@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The positive brain. Behavioral and fNIRS data (resting state cortical FC)",
-  "description": "Resting-state functional connectivity of posterior cortical areas was measured with functional near-infrared spectroscopy (fNIRS) in 43 participants. Participants were grouped by level of flourishing and subjective vitality (high vs. normal). This BIDS-NIRS (SNIRF) copy provides processed oxy- and deoxy-hemoglobin time courses from 7-minute resting-state recordings.",
-  "methods_description": "Data were recorded with a Hitachi ETG-4000 continuous-wave, 52-channel NIRS system at 10 Hz during a 7-minute resting-state run per participant. Hemoglobin values (HbO, HbR) are provided as released, in mM*mm, and were converted to SNIRF without filtering or resampling.",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 participants, grouped by level of flourishing and subjective vitality (high vs. normal). The dataset provides processed oxy- and deoxy-hemoglobin time courses from 52 channels over posterior cortical areas, recorded for 7 minutes at 10 Hz, to assess resting-state functional connectivity. This is a BIDS-NIRS (SNIRF) conversion of the public DANS release.",
+  "methods_description": "Seven-minute resting-state recordings were acquired with a continuous-wave Hitachi ETG-4000 Optical Topography System (52 channels, 10 Hz, 3 cm inter-optode distance, wavelengths 695 and 830 nm). Oxy- and deoxy-hemoglobin concentration-length products (mM*mm) were converted to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,10 +23,12 @@
       "term": "flourishing"
     },
     {
-      "term": "vitality"
+      "term": "subjective vitality"
     },
     {
-      "term": "positive psychology"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -70,7 +72,7 @@
     "nirs"
   ],
   "sizes": [
-    "475 MB (191 files)"
+    "640 MB (234 files)"
   ],
   "formats": [
     ".asv",
@@ -90,5 +92,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "87ac1b1b88428a737bc3e25f7e0d58cf1c80ce068c09c338fb124f0945dc8368"
+  "source_hash": "7725458293d7c47b94b83435f45ab9ec39e84008141706fd61007109b756876f"
 }
