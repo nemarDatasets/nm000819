@@ -29,7 +29,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnhum.2018.00540).",
-  "DatasetVersion": "1.0.15",
+  "DatasetVersion": "1.0.16",
   "EthicsApprovals": [
     "The protocol was approved by the ‘Ethics Committee at the University Hospital and University of Tübingen.’"
   ],
@@ -38,5 +38,5 @@
     "IZKF Tübingen (Junior Research Group 2115-0-0)",
     "Stiftung der deutschen Wirtschaft (sdw) GmbH"
   ],
-  "Version": "1.0.15"
+  "Version": "1.0.16"
 }
