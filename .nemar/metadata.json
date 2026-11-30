@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The positive brain. Behavioral and fNIRS data (resting state cortical FC)",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 participants, grouped by level of flourishing and subjective vitality (high vs. normal). The dataset provides processed oxy- and deoxy-hemoglobin time courses from 52 channels over posterior cortical areas, recorded for 7 minutes at 10 Hz, to assess resting-state functional connectivity. This is a BIDS-NIRS (SNIRF) conversion of the public DANS release.",
-  "methods_description": "Seven-minute resting-state recordings were acquired with a continuous-wave Hitachi ETG-4000 Optical Topography System (52 channels, 10 Hz, 3 cm inter-optode distance, wavelengths 695 and 830 nm). Oxy- and deoxy-hemoglobin concentration-length products (mM*mm) were converted to SNIRF without filtering or resampling.",
+  "description": "Resting-state fNIRS recordings from 43 participants, acquired with a Hitachi ETG-4000 system, used to assess functional connectivity of posterior cortical areas. Participants were grouped by level of flourishing and subjective vitality (high vs. normal). The dataset provides HbO and HbR time courses from 7-minute resting-state runs, converted to BIDS-NIRS (SNIRF) from the original public release.",
+  "methods_description": "Continuous-wave multichannel fNIRS (Hitachi ETG-4000, 52 channels, 10 Hz sampling, 695/830 nm, 3 cm channel distance) recorded a 7-minute resting-state run per participant. Oxy- and deoxy-hemoglobin time courses were converted to SNIRF without filtering, resampling or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,12 +23,10 @@
       "term": "flourishing"
     },
     {
-      "term": "subjective vitality"
+      "term": "vitality"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "positive psychology"
     }
   ],
   "related_identifiers": [
@@ -92,5 +90,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "7725458293d7c47b94b83435f45ab9ec39e84008141706fd61007109b756876f"
+  "source_hash": "f4bfcc3b128bb01fa0c60f263359183cd98dbce0f68f43a9ee5697e6a702be0c"
 }
