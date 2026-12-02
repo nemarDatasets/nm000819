@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The positive brain. Behavioral and fNIRS data (resting state cortical FC)",
-  "description": "Resting-state fNIRS recordings from 43 participants, acquired with a Hitachi ETG-4000 system, used to assess functional connectivity of posterior cortical areas. Participants were grouped by level of flourishing and subjective vitality (high vs. normal). The dataset provides HbO and HbR time courses from 7-minute resting-state runs, converted to BIDS-NIRS (SNIRF) from the original public release.",
-  "methods_description": "Continuous-wave multichannel fNIRS (Hitachi ETG-4000, 52 channels, 10 Hz sampling, 695/830 nm, 3 cm channel distance) recorded a 7-minute resting-state run per participant. Oxy- and deoxy-hemoglobin time courses were converted to SNIRF without filtering, resampling or rescaling.",
+  "description": "Resting-state functional connectivity of posterior cortical brain areas was measured with functional near-infrared spectroscopy (fNIRS) in 43 participants. Participants were grouped by level of flourishing (high vs. normal) and subjective vitality. This is a BIDS-NIRS (SNIRF) conversion of the public DANS release, containing processed oxy- and deoxy-hemoglobin time courses from 7-minute resting-state recordings.",
+  "methods_description": "Seven-minute resting-state recordings were acquired with a Hitachi ETG-4000 continuous-wave multichannel fNIRS system (52 channels, 10 Hz sampling, 695 and 830 nm). Oxy- and deoxy-hemoglobin time courses were converted to SNIRF as processed channels without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,6 +27,11 @@
     },
     {
       "term": "positive psychology"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -80,7 +85,6 @@
     ".mat",
     ".md",
     ".pdf",
-    ".png",
     ".py",
     ".sav",
     ".sh",
@@ -90,5 +94,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "f4bfcc3b128bb01fa0c60f263359183cd98dbce0f68f43a9ee5697e6a702be0c"
+  "source_hash": "ec8227d56a8a5c4bba869215da7430150b704eb9d1a2ff886b8ab0704fca8461"
 }
