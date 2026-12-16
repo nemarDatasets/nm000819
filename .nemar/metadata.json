@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The positive brain. Behavioral and fNIRS data (resting state cortical FC)",
-  "description": "Resting-state functional connectivity of posterior cortical brain areas was measured with functional near-infrared spectroscopy (fNIRS) in 43 participants. Participants were grouped by level of flourishing (high vs. normal) and subjective vitality. This is a BIDS-NIRS (SNIRF) conversion of the public DANS release, containing processed oxy- and deoxy-hemoglobin time courses from 7-minute resting-state recordings.",
-  "methods_description": "Seven-minute resting-state recordings were acquired with a Hitachi ETG-4000 continuous-wave multichannel fNIRS system (52 channels, 10 Hz sampling, 695 and 830 nm). Oxy- and deoxy-hemoglobin time courses were converted to SNIRF as processed channels without filtering or resampling.",
+  "description": "This dataset contains resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 participants, acquired with a Hitachi ETG-4000 system (52 channels, 10 Hz) over posterior cortical areas. Participants were grouped by level of flourishing and subjective vitality to examine resting-state cortical functional connectivity. This copy is converted to BIDS-NIRS (SNIRF) and contains processed oxy- and deoxy-hemoglobin time courses of 7-minute rest runs.",
+  "methods_description": "Seven-minute resting-state measurements were recorded with a continuous-wave multichannel NIRS system (Hitachi ETG-4000, 52 channels, 10 Hz sampling, 3 cm channel distance). Oxy- and deoxy-hemoglobin time courses were released as processed tables and converted to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,12 +26,12 @@
       "term": "vitality"
     },
     {
-      "term": "positive psychology"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -80,6 +80,7 @@
   "formats": [
     ".asv",
     ".csv",
+    ".html",
     ".json",
     ".m",
     ".mat",
@@ -94,5 +95,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "ec8227d56a8a5c4bba869215da7430150b704eb9d1a2ff886b8ab0704fca8461"
+  "source_hash": "c40c1bb406e0f7e3c94a2df909ba53f92b0ab5d87ccc01aa2a0f2d3f764d2478"
 }
