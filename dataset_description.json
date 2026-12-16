@@ -25,17 +25,18 @@
   "SourceDatasets": [
     {
       "DOI": "10.17026/dans-zym-vewk",
-      "URL": "https://doi.org/10.17026/DANS-ZYM-VEWK"
+      "URL": "https://doi.org/10.17026/DANS-ZYM-VEWK",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnhum.2018.00540).",
   "DatasetVersion": "1.0.17",
   "EthicsApprovals": [
-    "The protocol was approved by the ‘Ethics Committee at the University Hospital and University of Tübingen.’"
+    "The protocol was approved by the \u2018Ethics Committee at the University Hospital and University of T\u00fcbingen.\u2019"
   ],
   "Funding": [
-    "Milton Erickson Gesellschaft für klinische Hypnose e.V.",
-    "IZKF Tübingen (Junior Research Group 2115-0-0)",
+    "Milton Erickson Gesellschaft f\u00fcr klinische Hypnose e.V.",
+    "IZKF T\u00fcbingen (Junior Research Group 2115-0-0)",
     "Stiftung der deutschen Wirtschaft (sdw) GmbH"
   ],
   "Version": "1.0.17"

@@ -11,7 +11,7 @@ Resting state functional connectivy (FC) of posterior cortical brain areas was a
 
 ## Citation and contact
 
-F. Goldbeck. "The positive brain. Behavioral and fNIRS data (resting state cortical FC)". https://doi.org/10.17026/DANS-ZYM-VEWK. This deposit is a signal-identical BIDS conversion of that release.
+F. Goldbeck. "The positive brain. Behavioral and fNIRS data (resting state cortical FC)". https://doi.org/10.17026/DANS-ZYM-VEWK. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -32,7 +32,7 @@ F. Goldbeck. "The positive brain. Behavioral and fNIRS data (resting state corti
 
 ## At a glance
 
-- 43 participant(s); 43 SNIRF recording(s); task(s): rest; device (sidecar): Hitachi ETG-4000; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
+- 43 participant(s); 43 SNIRF recording(s); task(s): rest; device (sidecar): Hitachi ETG-4000; sampling 10.0 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 
