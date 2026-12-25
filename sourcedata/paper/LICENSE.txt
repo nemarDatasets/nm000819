@@ -1,9 +1,0 @@
-Paper: The Positive Brain – Resting State Functional Connectivity in Highly Vital and Flourishing Individuals
-DOI: https://doi.org/10.3389/fnhum.2018.00540
-Journal / year: Frontiers in Human Neuroscience 2019
-File: 10.3389_fnhum.2018.00540.pdf (sha256 4f2db074c174fa9b5d1dbb910bec52adc047f49b09618607b949ec4d5836db5d, 1034644 bytes)
-Downloaded from: https://www.frontiersin.org/articles/10.3389/fnhum.2018.00540/pdf (final URL https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2018.00540/pdf)
-Version: publishedVersion
-Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-Source of the licence statement: OpenAlex work https://openalex.org/W2910072558 location https://doi.org/10.3389/fnhum.2018.00540 field "license" = 'cc-by'; retrieved 2026-11-05T11:16:40Z.
-The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.

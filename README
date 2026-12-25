@@ -1,5 +1,7 @@
 # The positive brain. Behavioral and fNIRS data (resting state cortical FC)
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.3389%2Ffnhum.2018.00540-blue)](https://doi.org/10.3389/fnhum.2018.00540)
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
