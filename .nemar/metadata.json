@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The positive brain. Behavioral and fNIRS data (resting state cortical FC)",
-  "description": "This dataset contains resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 participants, acquired with a Hitachi ETG-4000 system (52 channels, 10 Hz) over posterior cortical areas. Participants were grouped by level of flourishing and subjective vitality to examine resting-state cortical functional connectivity. This copy is converted to BIDS-NIRS (SNIRF) and contains processed oxy- and deoxy-hemoglobin time courses of 7-minute rest runs.",
-  "methods_description": "Seven-minute resting-state measurements were recorded with a continuous-wave multichannel NIRS system (Hitachi ETG-4000, 52 channels, 10 Hz sampling, 3 cm channel distance). Oxy- and deoxy-hemoglobin time courses were released as processed tables and converted to SNIRF without filtering or resampling.",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 participants, with behavioral measures, used to assess functional connectivity of posterior cortical areas. Participants were grouped by level of flourishing and subjective vitality (high vs. normal). The data are processed oxy- and deoxyhemoglobin time courses from a Hitachi ETG-4000 system, converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Seven-minute resting-state recordings acquired with a continuous-wave Hitachi ETG-4000 system (52 channels, 10 Hz sampling, wavelengths 695 and 830 nm). Oxy- and deoxyhemoglobin values (mM·mm) are provided as released and were converted to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,15 +23,10 @@
       "term": "flourishing"
     },
     {
-      "term": "vitality"
+      "term": "subjective vitality"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "hemoglobin"
+      "term": "positive psychology"
     }
   ],
   "related_identifiers": [
@@ -75,25 +70,18 @@
     "nirs"
   ],
   "sizes": [
-    "640 MB (234 files)"
+    "496 MB (131 files)"
   ],
   "formats": [
-    ".asv",
-    ".csv",
     ".html",
     ".json",
-    ".m",
-    ".mat",
     ".md",
-    ".pdf",
     ".py",
-    ".sav",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "c40c1bb406e0f7e3c94a2df909ba53f92b0ab5d87ccc01aa2a0f2d3f764d2478"
+  "source_hash": "72ac2b9ddb765adfd004ffac182cacbb4436fba89eec1b8c32ec6364b14fbcaa"
 }
