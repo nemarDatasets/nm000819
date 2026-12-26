@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The positive brain. Behavioral and fNIRS data (resting state cortical FC)",
-  "description": "This dataset contains resting-state functional near-infrared spectroscopy (fNIRS) recordings and behavioral data from 43 participants. Resting-state functional connectivity of posterior cortical areas was assessed in groups defined by level of flourishing and subjective vitality. This copy is a BIDS-NIRS (SNIRF) conversion of the processed hemoglobin (HbO, HbR) data originally released via DANS.",
-  "methods_description": "Seven-minute resting-state recordings were acquired with a Hitachi ETG-4000 continuous-wave fNIRS system (52 channels, 10 Hz, wavelengths 695 and 830 nm). Oxy- and deoxy-hemoglobin time courses were converted to SNIRF 1.1 as processed channels without filtering or resampling.",
+  "description": "Resting-state functional connectivity of posterior cortical brain areas was measured with functional near-infrared spectroscopy (fNIRS) in 43 participants. Participants were grouped by level of flourishing and subjective vitality (high vs. normal). This BIDS-NIRS derivative provides the authors' processed hemoglobin (HbO, HbR) time courses from 7-minute resting-state recordings, converted to SNIRF.",
+  "methods_description": "Resting-state fNIRS was recorded with a Hitachi ETG-4000 continuous-wave system (52 channels, 10 Hz sampling, 3 cm channel distance) for about 7 minutes per participant. The released oxy- and deoxy-hemoglobin tables were merged and converted to SNIRF without filtering, resampling or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -26,12 +26,12 @@
       "term": "subjective vitality"
     },
     {
-      "term": "positive psychology"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "positive psychology"
     }
   ],
   "related_identifiers": [
@@ -88,5 +88,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ede118ef290cd8d7d4535fdcf56610a34bb5d627b68a296d8df06f0b95cb1e66"
+  "source_hash": "a22d1dc776484a82daf63cda4d8525a1bddb5c7766f36e8cb80596eb1ade63bf"
 }
