@@ -1,7 +1,7 @@
 {
  "id": "dataverse_10_17026_dans_zym_vewk",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/facts/try/dataverse_10_17026_dans_zym_vewk/bids",
+ "tree": "<DATA_DIR>",
  "n_recordings": 43,
  "n_read": 43,
  "read_errors": [],

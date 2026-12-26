@@ -28,7 +28,7 @@ F. Goldbeck. "The positive brain. Behavioral and fNIRS data (resting state corti
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC0-1.0. Where the source record states no licence, reuse only under the source record's terms as declared in the upstream record a licence (not yet confirmed for this deposit).
 - Ethics approvals recorded in dataset_description.json: The protocol was approved by the ‘Ethics Committee at the University Hospital and University of Tübingen.’.
 
 
@@ -54,7 +54,7 @@ F. Goldbeck. "The positive brain. Behavioral and fNIRS data (resting state corti
 
 - signal tables were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR; BIDS types NIRSCWHBO/NIRSCWHBR); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
 - Hitachi ETG-4000 HBA export without the header block: tab-separated, header 'Probe1(Oxy)|Probe1(Deoxy)' (sample counter), CH1..CH52, Mark; HbO and HbR of one 7-min resting-state run in two files RS_VP<nn>_Probe_<Oxy|Deoxy>.csv (README: "fNIRS_rawdata: oxy & deoxy timecourses of 7-min resting state for all 43 partcipants"; "The system consisted of 52 channels").
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as upstream source files (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - Notes from the readers: hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it; one recording released as 2 files (oxy, deoxy); channels merged, time from the first file; probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from from the device specification, not the dataset (Scholkmann et al. 2014 NeuroImage 85:6-27 "A review on continuous wave fNIRS ... instrumentation" Table 1 (compiled from company websites), https://www.zora.uzh); signal table without a probe layout: source/detector indices are the table channel numbers; time = sample index / 10 Hz (release README Introduction.pdf (text copy lane 7 tables inspect/papers_T2/zym_intro.txt): "A continuous wave, multichannel NIRS system (ETG-4000 Optical Topography System; Hitachi Medical Co., Japan) with a temporal resolution of 10 Hz"; same sentence in Goldbeck et al. 2019 Front Hum Neurosci doi 10.3389/fnhum.2018.00540 (PMC6339902); cross-check 4,400 rows / 10 Hz = 440 s vs README '7min resting state measurement').
 
@@ -91,7 +91,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source data, code and quality checks (version 1.0.4)
 
-- sourcedata/dataverse_10.17026_dans-zym-vewk/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- upstream source files the original release files exactly as downloaded (see upstream source files for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check FLAG (hbo: declared unit implies median SD 116 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); declared unit implies median SD 92.9 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); hbr: declared unit implies median SD 103 uM (outside 0.005-50.0 uM); magnitudes fi); channel layout CONSISTENT, 0 outlier recordings.
@@ -112,3 +112,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Data type
 - DatasetType set to derivative: the files hold processed data as released by the authors, not raw light intensity.
+
+## Recording channels
+
+Each fNIRS recording contains **104** channels per recording (per `*_channels.tsv` and `*_nirs.json`).

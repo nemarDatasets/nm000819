@@ -13,6 +13,6 @@
  "size_gb": "0.15",
  "n_files": "103",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/dataverse/10.17026_dans-zym-vewk",
+ "local_path": "<DATA_DIR>",
  "title": "The positive brain. Behavioral and fNIRS data (resting state cortical FC)"
 }

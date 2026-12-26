@@ -94,7 +94,7 @@
  "size_gb": "0.15",
  "checksums_available": "yes",
  "checksums_src": "md5 in repository API",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/dataverse/10.17026_dans-zym-vewk",
+ "local_path": "<DATA_DIR>",
  "mirrors": ":doi:10.17026/dans-zym-vewk (decide-loop duplicate); dataverse:doi:10.17026/DANS-ZYM-VEWK (decide-loop duplicate); doi:10.17026/dans-zym-vewk (decide-loop duplicate)",
  "flags": "none",
  "notes": "none",

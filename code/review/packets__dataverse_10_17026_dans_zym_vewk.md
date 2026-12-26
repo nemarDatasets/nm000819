@@ -1,9 +1,9 @@
 # Review packet: dataverse_10_17026_dans_zym_vewk
 
 - cid: dataverse:10.17026/dans-zym-vewk | family: table | census format: generic:csv | device: unknown | licence: CC0-1.0 | census hours unknown | census participants 43
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/dataverse_10_17026_dans_zym_vewk/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/8c75b92dc1/scripts/fnirs_bids (commit 8c75b92dc1)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/8c75b92dc1/scripts/fnirs_bids/configs/dataverse_10_17026_dans_zym_vewk.json
+- BIDS tree: <DATA_DIR>
+- converter snapshot: <DATA_DIR> (commit 8c75b92dc1)
+- dataset config: <DATA_DIR>
 
 ## Gate report
 ```json

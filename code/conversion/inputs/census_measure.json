@@ -1,7 +1,7 @@
 {
  "cid": "dataverse:10.17026/dans-zym-vewk",
  "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/dataverse/10.17026_dans-zym-vewk",
+ "target_dir": "<DATA_DIR>",
  "time": "2026-11-04T13:52:28Z",
  "recordings": [
   {
