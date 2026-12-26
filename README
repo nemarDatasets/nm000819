@@ -122,3 +122,5 @@ Each fNIRS recording contains **104** channels per recording (per `*_channels.ts
 - **Behavioral scores and group membership:** Behavioral scores and participant group labels (flourishing/vitality groups) from the upstream release were **not converted** into this BIDS repository; `participants.tsv` contains only anonymized `participant_id` entries.
 - **Hemoglobin units:** Signal units reflect the upstream software export convention as stored in the source files; see `derivatives/neuralreport/` for automated signal-quality notes.
 - **Source files:** Original source files and label-mapping tables (`sourcedata/`) were removed from this repository on 2026-12-25 and remain available at the upstream DOI listed in `SourceDatasets`.
+
+- **Resting-state duration (420 s vs 440 s):** Each recording has a total duration of `440.0 s` (`RecordingDuration: 440.0`): the `420 s` resting-state epoch spans the two event markers at `10.0 s` and `430.0 s` in `*_events.tsv`, flanked by a `10 s` pre-task buffer (`0–10 s`) and a `10 s` post-task buffer (`430–440 s`).
