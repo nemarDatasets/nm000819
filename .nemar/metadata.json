@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The positive brain. Behavioral and fNIRS data (resting state cortical FC)",
-  "description": "Resting-state fNIRS recordings (HbO and HbR) from 43 participants, acquired with a Hitachi ETG-4000 system to assess functional connectivity of posterior cortical areas. Participants were grouped by level of flourishing and subjective vitality. This copy is a BIDS-NIRS (SNIRF) conversion of the public DANS release, with behavioral data from the original study.",
-  "methods_description": "Seven-minute resting-state recordings were acquired with a continuous-wave Hitachi ETG-4000 Optical Topography System (52 channels, 10 Hz sampling, wavelengths 695 and 830 nm). Processed oxy- and deoxyhemoglobin time courses were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains resting-state functional near-infrared spectroscopy (fNIRS) recordings and behavioral data from 43 participants. Resting-state functional connectivity of posterior cortical areas was assessed in groups defined by level of flourishing and subjective vitality. This copy is a BIDS-NIRS (SNIRF) conversion of the processed hemoglobin (HbO, HbR) data originally released via DANS.",
+  "methods_description": "Seven-minute resting-state recordings were acquired with a Hitachi ETG-4000 continuous-wave fNIRS system (52 channels, 10 Hz, wavelengths 695 and 830 nm). Oxy- and deoxy-hemoglobin time courses were converted to SNIRF 1.1 as processed channels without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,6 +27,11 @@
     },
     {
       "term": "positive psychology"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -83,5 +88,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ae25e49f7ca54d34fe2525ba066cf34846e03643e00a9cff5acbd2594de30491"
+  "source_hash": "ede118ef290cd8d7d4535fdcf56610a34bb5d627b68a296d8df06f0b95cb1e66"
 }
