@@ -1,3 +1,12 @@
+1.0.19	2026-12-26
+	- Disclosed in README that behavioral scores and group membership were not converted (participants.tsv contains participant_id only), clarified upstream hemoglobin units, and noted that sourcedata/ files were removed on 2026-12-25.
+
+1.0.19	2026-12-26
+	- README: full original description restored; behavioral scores, group membership and demographics stated as not converted; hemoglobin unit stated as not confirmed.
+	- README and code/README: statements that the original release files are included in this copy removed.
+	- SourceDatasets Version corrected to 2.0, the DANS version that holds the converted files.
+	- No recording, channel or event file changed.
+
 1.0.18	2026-12-26
 	- Wrote official NEMAR CC0-1.0 LICENSE file.
 	- Removed FactsProvenance from *_nirs.json sidecars and scrubbed personal emails/paths from code/.
