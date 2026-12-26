@@ -9,8 +9,8 @@
 # Never files a publication request, never tags/releases/renames/changes visibility, deletes nothing. DRYRUN=1 stops after dedupe.
 # Usage: fnirs_deposit.sh <ID> <snapdir>   Status: R6/work/<ID>/deposit/fnirs_deposit.status (last line DEP_DONE <nm> <sha> | DEP_HOLD | DEP_FAIL)
 set -uo pipefail
-ROOT=<DATA_DIR> cd $ROOT
-R6=<DATA_DIR>
+ROOT=./data cd $ROOT
+R6=./data
 ID=$1; SNAP=$2; WID=../../fnirs-bids-20261104/work/$ID; W=$R6/work/$ID; T=$W/bids; D=$W/deposit; mkdir -p $W $D; ST=$D/fnirs_deposit.status
 # fb 05 Nov 03:15: own scratch dir for mku1024 per slot (slots of one deposit Job share /work; verify batches /work/mk_vb_<n> collided -> readfail)
 export MK_WORK=/work/mkw_$ID; mkdir -p $MK_WORK
@@ -21,14 +21,14 @@ mapfile -t PL < <($PY - "$R6/plan/plan.tsv" "$ID" <<'PYP'
 import csv,sys,re
 for r in csv.DictReader(open(sys.argv[1]),delimiter='\t'):
     if r['id']==sys.argv[2]:
-        c=list(csv.DictReader(open('<DATA_DIR>')))
+        c=list(csv.DictReader(open('./data')))
         row=[x for x in c if x['cid']==r['cid']][0]
         doi=row['doi'] if row['doi']!='unknown' else ''
         idp=r['cid'].split(':',1)[-1]
         t=re.sub(r'\s+',' ',row['dataset_title']).strip()
         try:
             import json as _j
-            t=_j.load(open(f"<DATA_DIR>"))['Name'].replace(' (fNIRS)','')
+            t=_j.load(open(f"./data"))['Name'].replace(' (fNIRS)','')
         except Exception: pass
         print((f"https://doi.org/{doi} " if doi else (row['url']+' '))+f"({row['repository']} {idp}, {t[:120]}; licence {row['licence']}: private copy, not for redistribution)")
         print(idp); print(doi or idp); print(t[:60])
@@ -68,13 +68,13 @@ if [ -e $W/NEMAR_ID ] || [ -e $T/.nemar ]; then
   RESUME=1; say "resume: existing $(cat $W/NEMAR_ID 2>/dev/null)"
 fi
 source $H/laneM_env.sh >/dev/null 2>&1
-laneM_setup_home
-export PATH="<HOME_DIR>"
+setup_env
+export PATH="$HOME"
 clean(){ grep -v -E "Update available|bun update|Run: bun|^─|───"; }
-# the pod mounts only .../sdp190/user: group quota 219,902,325,555,200 B (login-node xattr of sdp190, 2026-10-22); user rbytes = group rbytes
-quota_free(){ $PY -c "import os;g='<DATA_DIR>';b=g+'/user'
-try: q=int(os.getxattr(g,'ceph.quota.max_bytes')); u=int(os.getxattr(g,'ceph.dir.rbytes'))
-except Exception: q=219902325555200; u=int(os.getxattr(b,'ceph.dir.rbytes'))
+# the pod mounts only .../<GROUP>/user: group quota 219,902,325,555,200 B (host xattr of <GROUP>, 2026-10-22); user rbytes = group rbytes
+quota_free(){ $PY -c "import os;g='./data';b=g+'/user'
+try: q=int(os.getxattr(g,'fs.attr')); u=int(os.getxattr(g,'fs.attr'))
+except Exception: q=219902325555200; u=int(os.getxattr(b,'fs.attr'))
 print(q-u)"; }
 F0=$(quota_free); say "quota free bytes=$F0"
 [ "$F0" -gt 3000000000000 ] || hold "quota free $F0 < 3 TB"
