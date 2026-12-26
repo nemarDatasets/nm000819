@@ -10,7 +10,7 @@
   "trial_type": {
     "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
     "Levels": {
-      "1": "meaning not stated in the source"
+      "1": "Marker code 1 from the Mark column of the release; meaning not stated in the source"
     }
   },
   "value": {

@@ -1,3 +1,10 @@
+1.0.21	2026-12-26
+	- README: marker roles stated as an inference, because the release does not document the marker code; hemoglobin unit stated as an assumption in every place it is mentioned.
+	- README: list of unconverted release files corrected to match the 103 files of DANS version 2.0; statement that label-mapping tables are available upstream removed; channels with mostly missing samples disclosed.
+	- participants.json and task-rest_events.json descriptions corrected; code/README says that the release must be downloaded before a re-run.
+	- DatasetVersion and Version set to the same value.
+	- No recording, channel or event table changed.
+
 1.0.20	2026-12-26
 	- Disclosed in README that behavioral scores and group membership were not converted (participants.tsv contains participant_id only), clarified upstream hemoglobin units, and noted that sourcedata/ files were removed on 2026-12-25.
 
