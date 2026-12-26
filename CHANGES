@@ -1,4 +1,4 @@
-1.0.19	2026-12-26
+1.0.20	2026-12-26
 	- Disclosed in README that behavioral scores and group membership were not converted (participants.tsv contains participant_id only), clarified upstream hemoglobin units, and noted that sourcedata/ files were removed on 2026-12-25.
 
 1.0.19	2026-12-26
