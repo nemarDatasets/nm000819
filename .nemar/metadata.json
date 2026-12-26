@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The positive brain. Behavioral and fNIRS data (resting state cortical FC)",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 participants, with behavioral measures, used to assess functional connectivity of posterior cortical areas. Participants were grouped by level of flourishing and subjective vitality (high vs. normal). The data are processed oxy- and deoxyhemoglobin time courses from a Hitachi ETG-4000 system, converted to BIDS-NIRS (SNIRF).",
-  "methods_description": "Seven-minute resting-state recordings acquired with a continuous-wave Hitachi ETG-4000 system (52 channels, 10 Hz sampling, wavelengths 695 and 830 nm). Oxy- and deoxyhemoglobin values (mM·mm) are provided as released and were converted to SNIRF without filtering or resampling.",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 participants, used to assess functional connectivity of posterior cortical areas. Participants were grouped by level of flourishing and subjective vitality (high vs. normal). The release provides processed oxy- and deoxy-hemoglobin time courses, converted to BIDS-NIRS (SNIRF) format from the original DANS deposit.",
+  "methods_description": "Seven-minute resting-state recordings were acquired with a continuous-wave Hitachi ETG-4000 system (52 channels, 10 Hz sampling, wavelengths 695 and 830 nm). HbO and HbR time courses were converted to SNIRF without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -83,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "72ac2b9ddb765adfd004ffac182cacbb4436fba89eec1b8c32ec6364b14fbcaa"
+  "source_hash": "c9b60a7253d370c43967e0807093d6748953df4e1bb31ff9150ac753c33c3826"
 }
