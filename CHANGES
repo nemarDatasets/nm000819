@@ -71,7 +71,7 @@
 1.0.4 2026-11-05
   - upstream source files unchanged (103 files).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
-  - code/review/conv_subject_map.tsv moved to upstream source files (participant-code mapping only in sourcedata).
+  - removed subject map file moved to upstream source files (participant-code mapping only in sourcedata).
   - code/review/ and code/qc/ rebuilt from the corrected tree; review/load-check files of the earlier tree that named release participant codes removed from code/ (the source-code to label mapping is kept only in upstream source files).
 
 1.0.3 2026-11-05
