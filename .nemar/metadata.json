@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The positive brain. Behavioral and fNIRS data (resting state cortical FC)",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 participants, used to assess functional connectivity of posterior cortical areas. Participants were grouped by level of flourishing and subjective vitality (high vs. normal). This BIDS-NIRS (SNIRF) derivative holds the authors' processed oxy- and deoxy-hemoglobin time courses, recorded with a Hitachi ETG-4000 at 10 Hz.",
-  "methods_description": "Seven-minute resting-state recordings were acquired with a continuous-wave, 52-channel Hitachi ETG-4000 Optical Topography System sampled at 10 Hz. Channels were spaced 3 cm apart. The released HbO and HbR tables were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 participants, used to assess functional connectivity of posterior cortical areas. Participants were grouped by level of flourishing and subjective vitality (high vs. normal). This BIDS-NIRS derivative holds processed hemoglobin (HbO, HbR) time courses recorded with a 52-channel Hitachi ETG-4000 at 10 Hz. It is a conversion of the DANS data release.",
+  "methods_description": "Seven-minute resting-state fNIRS recordings were acquired with a 52-channel Hitachi ETG-4000 continuous-wave system at 10 Hz, with 3 cm channel distance. The released oxy and deoxy hemoglobin tables were merged and converted to SNIRF 1.1 without filtering or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,9 +27,6 @@
     },
     {
       "term": "positive psychology"
-    },
-    {
-      "term": "hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -73,7 +70,7 @@
     "nirs"
   ],
   "sizes": [
-    "496 MB (131 files)"
+    "165 MB (44 files)"
   ],
   "formats": [
     ".html",
@@ -86,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "029eb02056b6a26df5f6833e79a70f56fc998239441cbbe8e6c47f97d4920431"
+  "source_hash": "328203338c962370dec2ae280cb229bddbf3b5961e45631fef60cf6bb8ce41be"
 }
