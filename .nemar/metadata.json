@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "The positive brain. Behavioral and fNIRS data (resting state cortical FC)",
-  "description": "Resting-state fNIRS recordings from 43 participants, used to assess functional connectivity of posterior cortical areas. Participants were grouped by level of flourishing (high vs. normal) and subjective vitality (high vs. normal). This BIDS-NIRS derivative provides processed hemoglobin (HbO, HbR) time courses recorded with a Hitachi ETG-4000 at 10 Hz. It is a conversion of the original DANS release.",
-  "methods_description": "Seven-minute resting-state recordings were acquired with a continuous-wave, 52-channel Hitachi ETG-4000 Optical Topography System sampled at 10 Hz, with 3 cm channel distance. Oxy- and deoxy-hemoglobin time courses were converted from the released CSV tables to SNIRF without filtering, resampling or rescaling.",
+  "title": "The positive brain. Behavioral and fNIRS data (resting state cortical FC) (fNIRS subset)",
+  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 participants, used to assess functional connectivity of posterior cortical areas. Participants were grouped by level of flourishing and subjective vitality (high vs. normal). This BIDS-NIRS derivative provides processed hemoglobin (HbO, HbR) time courses recorded with a Hitachi ETG-4000 at 10 Hz, converted from the original DANS release.",
+  "methods_description": "Seven-minute resting-state fNIRS recordings were acquired with a 52-channel continuous-wave Hitachi ETG-4000 system at 10 Hz, with 3 cm channel distance. Oxy- and deoxy-hemoglobin time courses released by the authors were converted to SNIRF 1.1 / BIDS-NIRS without filtering or resampling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,11 +27,6 @@
     },
     {
       "term": "positive psychology"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -88,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "4c6e4f4558e5a9166d552518d76ab6d4f99be0e6c5e9f34f7d55bc1b3dc6f4f9"
+  "source_hash": "929b2b31eaca2d6ec1dbc3531b3809f693c8f8d94efa0e746e54c989d2e81327"
 }
