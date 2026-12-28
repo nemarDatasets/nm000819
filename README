@@ -1,4 +1,4 @@
-# The positive brain. Behavioral and fNIRS data (resting state cortical FC)
+# The positive brain. Behavioral and fNIRS data (resting state cortical FC) (fNIRS subset)
 
 This is a BIDS-NIRS derivative: the files hold hemoglobin values (HbO, HbR) as released by the authors, not raw light intensity. The original release files are not included here; they are available from DANS (https://doi.org/10.17026/dans-zym-vewk, version 2.0).
 
@@ -121,7 +121,12 @@ Each fNIRS recording contains **104** channels per recording (per `*_channels.ts
 ## Scope of converted data and known limitations
 
 - **Behavioral scores and group membership:** Behavioral scores and participant group labels (flourishing/vitality groups) from the upstream release were **not converted** into this BIDS repository; `participants.tsv` contains only anonymized `participant_id` entries.
-- **Hemoglobin units:** not stated by the release or the paper. The mM.mm in channels.tsv is an assumed Hitachi export convention, not a unit read from the source files; see "Hemoglobin unit (not confirmed)" above.
+- **Hemoglobin units:** not stated by the release or the paper. The `mM.mm` unit listed in `*_channels.tsv` is an assumed Hitachi export convention rather than a unit read from the source files (implied signal amplitudes are larger than expected for standard mM.mm values); see "Hemoglobin unit (not confirmed)" above.
 - **Source files:** the original release files (`sourcedata/`) were removed from this repository on 2026-12-25. They remain available at the upstream DOI listed in `SourceDatasets`.
 
 - **Recording length and markers:** each recording lasts 440 s and has two events with code `1`, at 10 s and 430 s. They are 420 s apart, which equals the 7-min resting phase described in the paper. The release does not document the marker code, so reading the two markers as the start and end of the resting phase is an inference, and the role of the first and last 10 s is not stated.
+
+## Derivatives
+
+- `derivatives/fnirs-montage/`: montage tables and literature-derived optode placement metadata (`montages.tsv`, `montage_recordings.tsv`, `paper_channels.tsv`, `paper_placements.{tsv,json}`, `paper_evidence.tsv`).
+- `derivatives/neuralreport/`: automated QC summary report (`summary.json`, `report.html`) regenerated on the restored SNIRF symlinks (`43/43` recordings).

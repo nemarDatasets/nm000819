@@ -1,3 +1,8 @@
+1.0.22	2026-12-28
+	- dataset_description.json / README: added "(fNIRS subset)" qualifier to the title because behavioral scores and group labels are not included in this copy.
+	- README: clarified that the hemoglobin unit (`mM.mm`) in `*_channels.tsv` is an assumed vendor export convention with implied amplitudes larger than expected, and added a short `Derivatives` section documenting `derivatives/fnirs-montage/` and `derivatives/neuralreport/`.
+	- Restored flattened git-annex pointer blobs to relative symlinks (`43/43` SNIRF recordings) and regenerated `derivatives/neuralreport/`.
+
 1.0.21	2026-12-26
 	- README: marker roles stated as an inference, because the release does not document the marker code; hemoglobin unit stated as an assumption in every place it is mentioned.
 	- README: list of unconverted release files corrected to match the 103 files of DANS version 2.0; statement that label-mapping tables are available upstream removed; channels with mostly missing samples disclosed.

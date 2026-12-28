@@ -1,5 +1,5 @@
 {
-  "Name": "The positive brain. Behavioral and fNIRS data (resting state cortical FC)",
+  "Name": "The positive brain. Behavioral and fNIRS data (resting state cortical FC) (fNIRS subset)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC0-1.0",
@@ -30,14 +30,14 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnhum.2018.00540).",
-  "DatasetVersion": "1.0.21",
+  "DatasetVersion": "1.0.22",
   "EthicsApprovals": [
-    "The protocol was approved by the \u2018Ethics Committee at the University Hospital and University of T\u00fcbingen.\u2019"
+    "The protocol was approved by the ‘Ethics Committee at the University Hospital and University of Tübingen.’"
   ],
   "Funding": [
-    "Milton Erickson Gesellschaft f\u00fcr klinische Hypnose e.V.",
-    "IZKF T\u00fcbingen (Junior Research Group 2115-0-0)",
+    "Milton Erickson Gesellschaft für klinische Hypnose e.V.",
+    "IZKF Tübingen (Junior Research Group 2115-0-0)",
     "Stiftung der deutschen Wirtschaft (sdw) GmbH"
   ],
-  "Version": "1.0.21"
+  "Version": "1.0.22"
 }
