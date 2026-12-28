@@ -88,7 +88,7 @@ Neither the release nor the paper states the unit of the HbO and HbR values. cha
 - 52-channel list CH1..CH52 (Hitachi 3x11 probe): source/detector indices are the channel numbers; channel coordinates (script_matlab/KoordsRecoded.txt) and the channel mapping (Nodlabels.txt) not converted.
 - probe wavelengths not stated in the release.
 - Mark column codes (non-zero samples) kept as trial_type codes; meaning not stated in the release (taken from the Oxy file).
-- The channel check in code/qc/ counts 0.537 % of the 4,472 channels (24: four each in sub-08, sub-14, sub-15, sub-17, sub-20 and sub-21) as missing (NaN) for more than half of their samples; channels.tsv does not mark them as bad.
+- The channel check in code/qc/ counts 0.537 % of the 4,472 channels (24: four each in sub-08, sub-14, sub-15, sub-17, sub-20 and sub-21) as missing (NaN) for more than half of their samples (53 to 77 %). They are marked `bad` in `*_channels.tsv`, with the share in `status_description`. In 18 further channels up to 49 % of the samples are missing; they keep the status `good`.
 - Behavioral scores, group membership and demographics (VPdata table of the release) not converted; see Participants.
 
 ## Code and quality checks

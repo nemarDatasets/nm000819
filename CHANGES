@@ -1,4 +1,6 @@
 1.0.22	2026-12-28
+	- Marked 24 channels in 6 recordings bad because more than half of their samples are missing, and described them in README. No recording changed.
+	- The original source files (`sourcedata/`) were removed on 2026-12-25; they remain available from the source record.
 	- README: clarified assumed Hitachi `mM.mm` hemoglobin unit convention (implied amplitudes larger than expected) and added a `Derivatives` section (`fnirs-montage`, `neuralreport`).
 	- Restored flattened git-annex blobs to relative symlinks (`43/43` SNIRF recordings) and regenerated `derivatives/neuralreport/`.
 	- Kept dataset title identical to upstream DANS v2.0 record; note in README that behavioral scores and group labels are not included in this copy.
