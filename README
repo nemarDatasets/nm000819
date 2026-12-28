@@ -1,4 +1,4 @@
-# The positive brain. Behavioral and fNIRS data (resting state cortical FC) (fNIRS subset)
+# The positive brain. Behavioral and fNIRS data (resting state cortical FC)
 
 This is a BIDS-NIRS derivative: the files hold hemoglobin values (HbO, HbR) as released by the authors, not raw light intensity. The original release files are not included here; they are available from DANS (https://doi.org/10.17026/dans-zym-vewk, version 2.0).
 
