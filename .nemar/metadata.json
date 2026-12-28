@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "The positive brain. Behavioral and fNIRS data (resting state cortical FC) (fNIRS subset)",
-  "description": "Resting-state functional near-infrared spectroscopy (fNIRS) recordings from 43 participants, used to assess functional connectivity of posterior cortical areas. Participants were grouped by level of flourishing and subjective vitality (high vs. normal). This BIDS-NIRS derivative provides processed hemoglobin (HbO, HbR) time courses recorded with a Hitachi ETG-4000 at 10 Hz, converted from the original DANS release.",
-  "methods_description": "Seven-minute resting-state fNIRS recordings were acquired with a 52-channel continuous-wave Hitachi ETG-4000 system at 10 Hz, with 3 cm channel distance. Oxy- and deoxy-hemoglobin time courses released by the authors were converted to SNIRF 1.1 / BIDS-NIRS without filtering or resampling.",
+  "title": "The positive brain. Behavioral and fNIRS data (resting state cortical FC)",
+  "description": "Resting-state fNIRS recordings from 43 participants, used to assess functional connectivity of posterior cortical areas. Participants were grouped by level of flourishing (high vs. normal) and subjective vitality (high vs. normal). This BIDS-NIRS derivative provides processed hemoglobin (HbO, HbR) time courses from a 52-channel Hitachi ETG-4000, converted from the original DANS release.",
+  "methods_description": "Seven-minute resting-state recordings were acquired with a continuous-wave Hitachi ETG-4000 Optical Topography System (52 channels, 10 Hz sampling, 3 cm channel distance). The released HbO and HbR time courses were converted to SNIRF/BIDS-NIRS without filtering, resampling or rescaling.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -24,6 +24,9 @@
     },
     {
       "term": "subjective vitality"
+    },
+    {
+      "term": "hemoglobin"
     },
     {
       "term": "positive psychology"
@@ -83,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "929b2b31eaca2d6ec1dbc3531b3809f693c8f8d94efa0e746e54c989d2e81327"
+  "source_hash": "167458ac23c2971d00ffd4aaaab6da7ac367d383e69dcbd308ba8d8fbc4732fc"
 }
